@@ -7,66 +7,120 @@
 <meta name="description" content="Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms.">
 <meta name="robots" content="index,follow">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111215" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://lazylabshq.com/">
 <meta property="og:url" content="https://lazylabshq.com/">
-<link rel="alternate" hreflang="en" href="https://lazylabshq.com/">
-<link rel="alternate" hreflang="ko" href="https://lazylabshq.com/ko/">
-<link rel="alternate" hreflang="x-default" href="https://lazylabshq.com/">
+
+<link rel="preload" href="assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lazy Labs">
 <meta property="og:title" content="Lazy Labs: the studio behind Pollfold and Answerfinch">
 <meta property="og:description" content="Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms.">
 <meta property="og:locale" content="en_US">
-<!-- favicon: waits for the Lazy Labs mark (in progress with the founder) -->
+<!-- favicon and mark: wait for the Lazy Labs mark (on hold with the founder); the header uses a temporary wordmark -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lazylabshq.com/#org","name":"Lazy Labs","alternateName":"레이지 랩스","legalName":"레이지 랩스","url":"https://lazylabshq.com/","foundingDate":"2026-10-14","taxID":"289-24-02816","founder":{"@type":"Person","name":"Seunghyeok Im","alternateName":"임승혁"},"address":{"@type":"PostalAddress","addressLocality":"Bucheon","addressRegion":"Gyeonggi-do","addressCountry":"KR"},"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"support@pollfold.com","name":"Pollfold"},{"@type":"ContactPoint","contactType":"customer support","email":"support@answerfinch.com","name":"Answerfinch"}],"sameAs":["https://apps.shopify.com/partners/sh-yim"]},{"@type":"SoftwareApplication","@id":"https://pollfold.com/#app","name":"Pollfold Multi-Store Survey","url":"https://pollfold.com/","applicationCategory":"BusinessApplication","operatingSystem":"Shopify","sameAs":["https://apps.shopify.com/pollfold-multi-store-survey"],"publisher":{"@id":"https://lazylabshq.com/#org"}},{"@type":"SoftwareApplication","@id":"https://answerfinch.com/#app","name":"Answerfinch","url":"https://answerfinch.com/","applicationCategory":"BusinessApplication","operatingSystem":"Google Workspace","sameAs":["https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339"],"publisher":{"@id":"https://lazylabshq.com/#org"}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lazylabshq.com/#org","name":"Lazy Labs","alternateName":"레이지 랩스","legalName":"레이지 랩스","url":"https://lazylabshq.com/","foundingDate":"2026-10-14","taxID":"289-24-02816","founder":{"@type":"Person","name":"Seunghyeok Im","alternateName":"임승혁"},"address":{"@type":"PostalAddress","addressLocality":"Bucheon","addressRegion":"Gyeonggi-do","addressCountry":"KR"},"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"support@pollfold.com","name":"Pollfold"},{"@type":"ContactPoint","contactType":"customer support","email":"support@answerfinch.com","name":"Answerfinch"}],"sameAs":["https://apps.shopify.com/partners/sh-yim"]},{"@type":"SoftwareApplication","@id":"https://pollfold.com/#app","name":"Pollfold: Post-Purchase Survey","url":"https://pollfold.com/","applicationCategory":"BusinessApplication","operatingSystem":"Shopify","sameAs":["https://apps.shopify.com/pollfold-multi-store-survey"],"publisher":{"@id":"https://lazylabshq.com/#org"}},{"@type":"SoftwareApplication","@id":"https://answerfinch.com/#app","name":"Answerfinch","url":"https://answerfinch.com/","applicationCategory":"BusinessApplication","operatingSystem":"Google Workspace","sameAs":["https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339"],"publisher":{"@id":"https://lazylabshq.com/#org"}}]}
 </script>
 <style>
-:root{--ink:#1c1c1e;--muted:#5d5d63;--line:#e4e1da;--bg:#fbfaf7;--card:#fff;--link:#1d4fa0}
-@media (prefers-color-scheme:dark){:root{--ink:#ecebe7;--muted:#a7a6a1;--line:#2c2c30;--bg:#141416;--card:#1c1c1f;--link:#9cc0ff}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR","Helvetica Neue",Arial,sans-serif}
-a{color:var(--link)}
+/* VOICE everyday, plain and exact
+   IDEA a sheet of paper folded once: the Pollfold corner and the Answerfinch bird are folds of the same sheet
+   PICTURE one folded sheet with a paper finch on it, flat planes, one light from the top left; yellow only on the fold and the beak
+   COLOUR ground #FAFAF8, paper #FFFFFF, ink #1B1B1F, soft ink #55534C, rule #E7E4DC, fold yellow #FFB800 (<=5% of the screen)
+   TYPE Figtree 600/400 (OFL)
+   LAYOUT 12-column grid, 1200px; hero text cols 1-6, picture 7-12; products as an auto-fill grid that grows with each product */
+@font-face{font-family:"Figtree";font-weight:400;font-display:swap;src:url("assets/fonts/Figtree-Regular.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-weight:500;font-display:swap;src:url("assets/fonts/Figtree-Medium.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-weight:600;font-display:swap;src:url("assets/fonts/Figtree-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-weight:700;font-display:swap;src:url("assets/fonts/Figtree-Bold.woff2") format("woff2")}
+:root{--a-paper:#ffffff;--a-shade:#efece5;--a-ground:#f6f4ef;--a-ink:#1b1b1f;--a-rule:#e2ded4;--ground:#fafaf8;--paper:#ffffff;--ink:#1b1b1f;--soft:#55534c;--mute:#706d64;--rule:#e7e4dc;--fold:#ffb800;--fold-d:#e2a200;--shade:#efece5;--link:#1b1b1f;
+--sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px}
+@media (prefers-color-scheme:dark){:root{--ground:#141416;--paper:#1b1b1e;--ink:#f1efe9;--soft:#c4c1b8;--mute:#9a978e;--rule:#2c2b2f;--shade:#0e0e10;--link:#f1efe9}}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:clip}
+a{color:var(--link);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1.5px;text-underline-offset:4px}
+a:hover{text-decoration-color:var(--fold)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--fold);border-radius:3px}
 :lang(ko){word-break:keep-all;overflow-wrap:anywhere}
-.wrap{max-width:880px;margin:0 auto;padding:0 22px}
-header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
-.word{font-weight:700;letter-spacing:-.01em;font-size:19px;color:var(--ink);text-decoration:none}
-.lang{font-size:15px;color:var(--muted)}
-main .wrap{padding-top:44px;padding-bottom:56px}
-h1{font-size:clamp(28px,4.2vw,38px);line-height:1.22;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
-.lead{font-size:19px;color:var(--muted);margin:0 0 36px;max-width:68ch}
-main p,.list,.legal,table{max-width:68ch}
-h2{font-size:22px;margin:44px 0 14px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column}
-.card h3{font-size:21px;margin:0 0 4px}
-.card dl{margin:0}.card dt{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-top:12px}.card dd{margin:2px 0 0}
-:lang(ko) .card dt{font-size:14px;font-weight:600;letter-spacing:0;text-transform:none}
-.card .links{margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px}
-.list{display:grid;gap:14px}.list p{margin:0}.list strong{display:block}
-.legal p{margin:0 0 6px}
-table{border-collapse:collapse;font-size:15px;width:100%}th,td{text-align:left;border-bottom:1px solid var(--line);padding:8px 10px 8px 0;vertical-align:top}th{width:13em;font-weight:600;color:var(--muted)}
-@media (max-width:480px){table,tbody,tr,th,td{display:block;width:auto}th{padding:10px 0 0;border:0}td{padding:2px 0 10px}}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}footer .wrap{padding-top:22px;padding-bottom:28px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(24px,4vw)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;background:var(--paper);padding:8px 12px;z-index:9}
+header{background:var(--ground)}
+header .wrap{display:flex;align-items:center;gap:var(--s4);height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px;letter-spacing:-.01em;color:var(--ink);text-decoration:none;margin-right:auto}
+header nav{display:flex;gap:28px;font-size:15px;font-weight:500}header nav a,.lang{color:var(--soft);text-decoration:none}header nav a:hover,.lang:hover{color:var(--ink)}
+.lang{font-size:15px;font-weight:500}
+.hero{background:var(--ground);border-bottom:1px solid var(--rule)}
+.hero .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3);align-items:center;padding-top:var(--s6);padding-bottom:var(--s6)}
+.hero .text{grid-column:1/7}.hero .fig{grid-column:7/13}
+h1{font-weight:600;font-size:clamp(36px,4.2vw,54px);line-height:1.08;letter-spacing:-.022em;margin:0;text-wrap:balance}
+:lang(ko) h1{line-height:1.25;letter-spacing:-.02em}
+.lead{font-size:19px;line-height:1.55;color:var(--soft);margin:var(--s3) 0 var(--s4);max-width:44ch}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3)}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:16px;padding:13px 20px;border-radius:8px}
+.btn:hover{color:var(--paper);box-shadow:inset 0 -3px 0 var(--fold)}
+.cta .more{font-weight:500}
+.fig svg{width:100%;height:auto;display:block;max-height:460px}
+section .wrap{padding-top:var(--s7);padding-bottom:var(--s7)}
+section+section .wrap{border-top:1px solid var(--rule)}
+.sechead{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3);align-items:end;margin-bottom:var(--s5)}
+.sechead h2{grid-column:1/6;font-weight:600;font-size:clamp(28px,2.8vw,36px);line-height:1.15;letter-spacing:-.015em;margin:0}
+.sechead p{grid-column:7/13;margin:0;color:var(--soft);font-size:18px;max-width:46ch}
+.sechead.stack{display:block}.sechead.stack h2{margin-bottom:var(--s3)}.sechead.stack p{max-width:64ch;color:var(--ink);font-size:20px;line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:var(--s3)}
+.card{border:1px solid var(--rule);border-radius:14px;background:var(--paper);padding:var(--s4);display:flex;flex-direction:column}
+.card .top{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s3)}
+.card .top img{width:56px;height:56px;border-radius:13px}
+@media (prefers-color-scheme:dark){.card .top img{box-shadow:0 0 0 1px var(--rule)}.fig svg>path:nth-child(1){fill:#0c0c0e}}
+.card h3{margin:0;font-weight:600;font-size:24px;letter-spacing:-.01em;line-height:1.2}
+.card .plat{display:block;font-size:14px;color:var(--mute);font-weight:500;margin-top:2px}
+.card .what{margin:0 0 var(--s3);font-size:17px}
+.card dl{display:grid;grid-template-columns:max-content 1fr;gap:10px var(--s3);margin:0 0 var(--s3);padding-top:var(--s3);border-top:1px solid var(--rule);font-size:15px}
+.card dt{color:var(--mute)}.card dd{margin:0}
+.card .links{list-style:none;margin:auto 0 0;padding:var(--s2) 0 0;display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:15px;font-weight:600}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s5);margin:0;padding:0;list-style:none}
+.work li{padding:var(--s3) 0;border-top:1px solid var(--rule)}
+.work h3{margin:0 0 4px;font-weight:600;font-size:18px;letter-spacing:-.005em}
+.work p{margin:0 0 var(--s1);color:var(--soft);font-size:16px}
+.work .ev{font-size:14px;font-weight:600;display:flex;flex-wrap:wrap;gap:4px var(--s2)}
+.company{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3)}
+.company .facts{grid-column:1/8}.company .legal{grid-column:9/13}
+.company h3{font-weight:600;font-size:15px;color:var(--mute);margin:0 0 var(--s2)}
+table{border-collapse:collapse;font-size:15px;width:100%}
+th,td{text-align:left;border-top:1px solid var(--rule);padding:12px 0;vertical-align:top}th{width:13em;font-weight:500;color:var(--mute);padding-right:var(--s2)}
+.legal p{margin:0 0 var(--s2);font-size:15px}.legal b{display:block;font-weight:600;margin-bottom:2px}
+footer{background:var(--ground);border-top:1px solid var(--rule)}footer .wrap{padding-top:var(--s4);padding-bottom:var(--s5);color:var(--mute);font-size:14px}
+footer p{margin:0 0 6px;max-width:100ch}footer .nw{white-space:nowrap}
+@media (max-width:960px){.hero .text,.hero .fig{grid-column:1/-1}.hero .fig{order:-1;max-width:520px}.sechead h2,.sechead p{grid-column:1/-1}.work{grid-template-columns:1fr}.company .facts,.company .legal{grid-column:1/-1}header nav{display:none}}
+@media (max-width:480px){section .wrap{padding-top:var(--s6);padding-bottom:var(--s6)}.hero .wrap{padding-top:var(--s4);padding-bottom:var(--s5)}.card{padding:var(--s3)}
+table,tbody,tr,th,td{display:block;width:auto}th{padding:12px 0 0}td{border-top:0;padding:2px 0 12px}.card dl{grid-template-columns:1fr;gap:2px}.card dd{margin-bottom:8px}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="word" href="https://lazylabshq.com/">Lazy Labs</a><a class="lang" href="https://lazylabshq.com/ko/" hreflang="ko">한국어</a></div></header>
-<main><div class="wrap">
-<h1>Lazy Labs is a software studio making Pollfold and Answerfinch</h1>
-<p class="lead">Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold, post-purchase surveys for Shopify stores, and Answerfinch, email routing for Google Forms™.</p>
-<h2>Products</h2>
-<div class="cards"><article class="card"><h3>Pollfold</h3><dl><dt>What it does</dt><dd>Ask buyers how they found you after checkout and see the order count, order value and AOV behind each answer. With several stores, compare their answers side by side.</dd><dt>Who it is for</dt><dd>Shopify brands with one store or several, and agencies.</dd><dt>Price</dt><dd>The first store that collects responses in each store group is free. Each additional one is USD 29 every 30 days, billed by Shopify.</dd><dt>Available since</dt><dd>Shopify App Store, December 2026</dd><dt>Latest update</dt><dd>4 December 2026</dd></dl><ul class="links"><li><a href="https://pollfold.com/">Website</a></li><li><a href="https://apps.shopify.com/pollfold-multi-store-survey">Shopify App Store</a></li><li><a href="https://pollfold.com/changelog/">Changelog</a></li></ul></article><article class="card"><h3>Answerfinch</h3><dl><dt>What it does</dt><dd>Send new Google Forms™ responses to you, your team or the respondent, based on their answers. Pro adds CC and BCC, addresses chosen by answer, and your own sender name and Reply‑To.</dd><dt>Who it is for</dt><dd>Teams that collect requests, sign-ups or orders with Google Forms.</dd><dt>Price</dt><dd>The free plan runs one rule at a time. Pro is USD 4 a month or USD 29 a year.</dd><dt>Available since</dt><dd>Google Workspace Marketplace, 2026</dd><dt>Latest update</dt><dd>4 December 2026</dd></dl><ul class="links"><li><a href="https://answerfinch.com/">Website</a></li><li><a href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339">Google Workspace Marketplace</a></li><li><a href="https://answerfinch.com/changelog/">Changelog</a></li></ul></article></div>
-<h2>What you can count on</h2>
-<div class="list"><p><strong>Dated changes.</strong>Each product keeps a changelog with the date of every release and what it changes for you.</p><p><strong>Replies within 2 business days.</strong>Each product has its own support address, and every email gets a reply within 2 business days.</p><p><strong>Data stays minimal.</strong>Answerfinch processes form responses inside your own Google account and does not send them to our servers. Pollfold does not ask buyers for a name, email, phone or address, hosts data in Germany and keeps responses for up to 12 months (see its <a href="https://app.pollfold.com/dpa">data processing addendum</a>).</p><p><strong>Notice before anything ends.</strong>If we ever stop offering a product, we&#x27;ll announce it at least 90 days ahead and keep data export available until it closes.</p><p><strong>Price changes are announced.</strong>Pollfold gives at least 30 days’ notice in the app before a price change applies to you.</p></div>
-<h2>About Lazy Labs</h2>
-<p>Lazy Labs began in October 2026 and has since released Answerfinch on the Google Workspace Marketplace and Pollfold on the Shopify App Store. The aim is the same value as established tools, at a lower price, with the details finished: errors you can act on, previews before anything is sent, and copy that says exactly what happens. The commitments above are how we hold ourselves to that.</p>
-<h2>Legal</h2>
-<div class="legal"><p>Pollfold: <a href="https://app.pollfold.com/terms">Terms</a> · <a href="https://app.pollfold.com/privacy-policy">Privacy policy</a> · <a href="https://app.pollfold.com/dpa">Data processing addendum</a> · <a href="https://pollfold.com/data/">What data Pollfold reads</a></p><p>Answerfinch: <a href="https://answerfinch.com/terms.html">Terms</a> · <a href="https://answerfinch.com/privacy.html">Privacy policy</a></p></div>
-<h2>Business information</h2>
-<table><tr><th>Business name</th><td>Lazy Labs (레이지 랩스)</td></tr><tr><th>Business type</th><td>Sole proprietorship, Republic of Korea</td></tr><tr><th>Representative</th><td>Seunghyeok Im</td></tr><tr><th>Business registration no.</th><td>289-24-02816</td></tr><tr><th>Location</th><td>Bucheon-si, Gyeonggi-do, Republic of Korea</td></tr><tr><th>Phone</th><td>0502-1945-2027</td></tr><tr><th>Contact</th><td><a href="mailto:support@pollfold.com">support@pollfold.com</a> (Pollfold)<br><a href="mailto:support@answerfinch.com">support@answerfinch.com</a> (Answerfinch)</td></tr></table>
-</div></main>
-<footer><div class="wrap"><p>Lazy Labs (레이지 랩스) · Representative: Seunghyeok Im · Business registration no. 289-24-02816 · Bucheon-si, Gyeonggi-do · Tel. 0502-1945-2027 · support@pollfold.com · support@answerfinch.com</p><p>Google Forms™ is a trademark of Google LLC. Shopify is a trademark of Shopify Inc. Lazy Labs is not affiliated with Google or Shopify.</p></div></footer>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="logo" href="https://lazylabshq.com/"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 1h24v15l-9 9H1z" fill="currentColor"/><path d="M25 16h-9v9z" fill="#ffb800"/></svg>lazy labs</a>
+<nav aria-label="Sections"><a href="#products">Products</a><a href="#work">How we work</a><a href="#company">Company</a></nav></div></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="text"><h1>Software that does one job well, inside tools you already use</h1>
+<p class="lead">Lazy Labs is a software studio in Bucheon, South Korea. Our products work inside Shopify and Google Forms™.</p>
+<p class="cta"><a class="btn" href="#products">See our products</a><a class="more" href="#work">How we work</a></p></div>
+<div class="fig" aria-hidden="true"><svg viewBox="0 0 560 460" role="img"><path d="M70 52h360v268l-92 92H70z" fill="var(--a-shade)" transform="translate(14 14)"/><path d="M70 52h360v268l-92 92H70z" fill="var(--a-paper)" stroke="var(--a-rule)" stroke-width="1.5"/><path d="M430 320h-92v92z" fill="#ffb800"/><path d="M430 320h-92l6 6h80z" fill="#e2a200"/><g transform="translate(92 70) scale(.82)"><path d="M20 230 L230 70 L286 214 Z" fill="var(--a-paper)" stroke="var(--a-rule)" stroke-width="1.5" stroke-linejoin="round"/><path d="M20 230 L286 214 L160 286 Z" fill="var(--a-shade)" stroke="var(--a-rule)" stroke-width="1.5" stroke-linejoin="round"/><path d="M230 70 L310 52 L286 214 Z" fill="var(--a-ground)" stroke="var(--a-rule)" stroke-width="1.5" stroke-linejoin="round"/><path d="M106 206 L232 132 L204 236 Z" fill="var(--a-ink)"/><path d="M310 52 L356 70 L308 86 Z" fill="#ffb800"/><circle cx="276" cy="88" r="7" fill="var(--a-ink)"/><path d="M136 284 L150 284 L130 334 Z" fill="var(--a-ink)"/><path d="M170 280 L184 280 L168 334 Z" fill="var(--a-ink)"/></g></svg></div>
+</div></div>
+<section id="products"><div class="wrap">
+<div class="sechead"><h2>Products</h2><p>Each product does one job inside the platform it runs on.</p></div>
+<div class="grid"><article class="card"><div class="top"><img src="assets/pf-mark-256.png" width="56" height="56" alt=""><div><h3>Pollfold</h3><span class="plat">for Shopify</span></div></div><p class="what">Ask buyers how they found you after checkout and see the order count, order value and AOV behind each answer. With several stores, compare their answers side by side.</p><dl><dt>Who it is for</dt><dd>Shopify brands with one store or several, and agencies.</dd><dt>Price</dt><dd>The first store that collects responses in each store group is free. Each additional one is USD 29 every 30 days, billed by Shopify.</dd><dt>Available since</dt><dd>Shopify App Store, 2 December 2026</dd><dt>Latest update</dt><dd>4 December 2026</dd></dl><ul class="links"><li><a href="https://pollfold.com/">Website</a></li><li><a href="https://apps.shopify.com/pollfold-multi-store-survey">Shopify App Store</a></li><li><a href="https://pollfold.com/changelog/">Changelog</a></li></ul></article><article class="card"><div class="top"><img src="assets/af-mark-256.png" width="56" height="56" alt=""><div><h3>Answerfinch</h3><span class="plat">for Google Forms™</span></div></div><p class="what">Send new Google Forms™ responses to you, your team or the respondent, based on their answers. Pro adds CC and BCC, addresses chosen by answer, and your own sender name and Reply‑To.</p><dl><dt>Who it is for</dt><dd>Teams that collect requests, sign-ups or orders with Google Forms.</dd><dt>Price</dt><dd>The free plan runs one rule at a time. Pro is USD 4 a month or USD 29 a year.</dd><dt>Available since</dt><dd>Google Workspace Marketplace, 14 November 2026</dd><dt>Latest update</dt><dd>4 December 2026</dd></dl><ul class="links"><li><a href="https://answerfinch.com/">Website</a></li><li><a href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339">Google Workspace Marketplace</a></li><li><a href="https://answerfinch.com/changelog/">Changelog</a></li></ul></article></div>
+</div></section>
+<section id="work"><div class="wrap">
+<div class="sechead"><h2>How we work</h2><p>Commitments you can check, each with the page that shows it.</p></div>
+<ul class="work"><li><div><h3>Dated changes</h3><p>Our changelogs list dated product updates and what changed.</p><p class="ev"><a href="https://pollfold.com/changelog/">Pollfold changelog</a><a href="https://answerfinch.com/changelog/">Answerfinch changelog</a></p></div></li><li><div><h3>Replies within 2 business days</h3><p>Each product has its own support address, and every email gets a reply within 2 business days.</p><p class="ev"><a href="mailto:support@pollfold.com">support@pollfold.com</a><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></p></div></li><li><div><h3>Notice before anything ends</h3><p>If we stop offering a product, we announce it at least 90 days ahead. Pollfold lets you export retained responses and available reports as CSV during the notice period; the Answerfinch notice explains how to export your rules and settings.</p><p class="ev"><a href="https://app.pollfold.com/terms">Pollfold terms</a><a href="https://answerfinch.com/terms.html">Answerfinch terms</a></p></div></li><li><div><h3>Data stays minimal</h3><p>Answerfinch processes responses inside your Google account. Pollfold does not ask buyers for a name, email, phone or address.</p><p class="ev"><a href="https://pollfold.com/data/">What Pollfold reads</a><a href="https://answerfinch.com/privacy.html">Answerfinch privacy</a></p></div></li><li><div><h3>Price changes are announced</h3><p>Pollfold gives at least 30 days’ notice in the app before a price change applies to you.</p><p class="ev"><a href="https://app.pollfold.com/terms">Pollfold terms</a></p></div></li><li><div><h3>Our pricing principle</h3><p>The same value as established tools, at a lower price, with the details finished.</p><p class="ev"><a href="https://pollfold.com/#pricing">Pollfold pricing</a><a href="https://answerfinch.com/#pricing">Answerfinch pricing</a></p></div></li></ul>
+</div></section>
+<section id="company"><div class="wrap">
+<div class="sechead stack"><h2>Company</h2><p>Lazy Labs began in October 2026 and has since released Answerfinch on the Google Workspace Marketplace and Pollfold on the Shopify App Store. The aim is the same value as established tools, at a lower price, with the details finished: errors you can act on, previews before anything is sent, and copy that says exactly what happens. The commitments above are how we hold ourselves to that.</p></div>
+<div class="company"><div class="facts"><h3>Business information</h3><table><tr><th>Founded</th><td>October 2026</td></tr><tr><th>Business name</th><td>Lazy Labs (레이지 랩스)</td></tr><tr><th>Business type</th><td>Sole proprietorship, Republic of Korea</td></tr><tr><th>Representative</th><td>Seunghyeok Im</td></tr><tr><th>Business registration no.</th><td>289-24-02816</td></tr><tr><th>Location</th><td>Bucheon-si, Gyeonggi-do, Republic of Korea</td></tr><tr><th>Phone</th><td>0502-1945-2027</td></tr><tr><th>Contact</th><td><a href="mailto:support@pollfold.com">support@pollfold.com</a> (Pollfold)<br><a href="mailto:support@answerfinch.com">support@answerfinch.com</a> (Answerfinch)</td></tr></table></div>
+<div class="legal"><h3>Legal</h3><p><b>Pollfold</b><a href="https://app.pollfold.com/terms">Terms</a> · <a href="https://app.pollfold.com/privacy-policy">Privacy policy</a> · <a href="https://app.pollfold.com/dpa">Data processing addendum</a> · <a href="https://pollfold.com/data/">What data Pollfold reads</a></p><p><b>Answerfinch</b><a href="https://answerfinch.com/terms.html">Terms</a> · <a href="https://answerfinch.com/privacy.html">Privacy policy</a></p></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Lazy Labs (레이지 랩스) · Representative: Seunghyeok Im · Business registration no. <span class="nw">289-24-02816</span> · Bucheon-si, Gyeonggi-do · Tel. <span class="nw">0502-1945-2027</span> · support@pollfold.com · support@answerfinch.com</p><p>Google Forms™ is a trademark of Google LLC. Shopify is a trademark of Shopify Inc. Lazy Labs is not affiliated with Google or Shopify.</p></div></footer>
 </body>
 </html>
