@@ -5,7 +5,6 @@
 ## Studio
 
 - [English site](https://lazylabshq.com/): products, support commitments, and business information.
-- [한국어 사이트](https://lazylabshq.com/ko/): 제품, 지원, 사업자 정보.
 
 ## Products
 
