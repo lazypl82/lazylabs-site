@@ -9,7 +9,7 @@
 
 ## Products
 
-- [Pollfold](https://pollfold.com/): post-purchase surveys across multiple Shopify stores.
+- [Pollfold](https://pollfold.com/): post-purchase surveys for Shopify stores, with order value by answer and store-by-store comparison.
 - [Pollfold App Store listing](https://apps.shopify.com/pollfold-multi-store-survey)
 - [Pollfold changelog](https://pollfold.com/changelog/)
 - [Pollfold data and permissions](https://pollfold.com/data/)
