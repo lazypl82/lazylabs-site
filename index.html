@@ -52,16 +52,16 @@ details::details-content{block-size:0;opacity:0;overflow:clip;content-visibility
 details[open]::details-content{block-size:auto;opacity:1;content-visibility:visible;transition:block-size 200ms cubic-bezier(.2,.7,.2,1),opacity 200ms cubic-bezier(.2,.7,.2,1),content-visibility 200ms allow-discrete}
 .chev{display:inline-block;width:14px;height:14px;transform:rotate(-90deg)}details[open]>summary .chev{transform:rotate(0);transition:transform 200ms cubic-bezier(.2,.7,.2,1)}
 /* hero */
-.hero{background:var(--ground)}.hero .wrap{padding-top:80px}
-h1{font-weight:600;font-size:clamp(40px,7.4vw,104px);line-height:.95;letter-spacing:-.048em;margin:0;max-width:11.5em;text-wrap:balance}
-.lead{font-size:19px;line-height:1.55;color:var(--soft);margin:32px 0 28px;max-width:52ch}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin:0 0 56px}
+.hero{background:var(--ground)}.hero .wrap{padding-top:56px}
+h1{font-weight:600;font-size:clamp(40px,6.2vw,88px);line-height:.95;letter-spacing:-.048em;margin:0;max-width:11.5em;text-wrap:balance}
+.lead{font-size:19px;line-height:1.55;color:var(--soft);margin:24px 0 24px;max-width:60ch}
+.herobar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin:0 0 20px}.cta{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin:0}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:16px;height:52px;padding:0 24px;border-radius:10px;transition:background .15s}
 .btn:hover{background:#000;color:#fff}.btn:active{transform:translateY(1px)}
 @media (prefers-color-scheme:dark){.btn:hover{background:#fff;color:#000}}
 .more{font-weight:500}
 .herofig{margin:0;padding-bottom:48px}
-.switch{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px;padding:4px;background:var(--band);border-radius:10px;width:max-content;max-width:100%}
+.switch{display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:4px;background:var(--band);border-radius:10px;width:max-content;max-width:100%}
 .switch button{font:500 14px/1.2 var(--sans);color:var(--soft);background:none;border:0;border-radius:7px;padding:9px 14px;cursor:pointer}
 .switch button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:0 0 0 1px var(--soft)}
 .plabel{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:13px;color:var(--soft);margin:0 0 10px}.plabel b{font-weight:600;color:var(--ink)}
@@ -69,7 +69,7 @@ h1{font-weight:600;font-size:clamp(40px,7.4vw,104px);line-height:.95;letter-spac
 /* screen frames: 1px border, radius, no shadow; a 1px folded top-right corner is the only trace of paper */
 .frame{position:relative;margin:0;border:1px solid var(--rule2);border-radius:14px;overflow:hidden;background:#fff}
 .frame::after{content:"";position:absolute;top:-1px;right:-1px;width:22px;height:22px;background:linear-gradient(225deg,var(--fold-bg,var(--ground)) 0 calc(50% - .5px),var(--rule2) calc(50% - .5px) calc(50% + .5px),var(--under) calc(50% + .5px));border-bottom-left-radius:2px}
-.hero .frame{max-height:560px}.hero .frame img{width:100%;height:auto}
+.hero .frame{max-height:560px}.hero .frame img{width:100%;height:auto}.hero .view[data-view="af"] .frame{max-width:880px}
 @media (prefers-color-scheme:dark){.frame img{filter:brightness(.94)}}
 figcaption{font-size:13px;color:var(--soft);margin:0 0 10px}
 /* P2 dated record rows */
@@ -121,7 +121,7 @@ footer{background:var(--ground);border-top:1px solid var(--rule)}footer .wrap{pa
 .pbody,.studio,.commits{grid-template-columns:minmax(0,1fr)}.ptext,.pshot,.about,.facts2,.legal{grid-column:1/-1}.pshot{order:-1}
 .rows li a{grid-template-columns:auto 1fr;gap:2px 12px}.rows .t{grid-column:1/-1}.rows .go2{display:none}
 .prod>summary{grid-template-columns:56px 1fr}.prod .mark{width:56px;height:56px;border-radius:13px}.prod .open{grid-column:2}.prod h3{font-size:30px}.pl{margin-left:80px}}
-@media (max-width:480px){.hero .wrap{padding-top:32px}.lead{font-size:17px;margin:20px 0}.cta{margin-bottom:28px;gap:16px}.btn{height:48px;padding:0 18px}
+@media (max-width:480px){.hero .wrap{padding-top:32px}.lead{font-size:17px;margin:20px 0}.cta{gap:16px}.herobar{margin-bottom:16px}.btn{height:48px;padding:0 18px}
 section .wrap{padding-top:72px;padding-bottom:72px}.value{font-size:19px}.about{font-size:19px}.pl{margin-left:0;margin-top:0}.switch{width:100%}.switch button{flex:1 1 auto}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after,details::details-content{transition:none!important}.btn:active{transform:none}}
 </style>
@@ -134,10 +134,10 @@ section .wrap{padding-top:72px;padding-bottom:72px}.value{font-size:19px}.about{
 <main id="main">
 <div class="hero"><div class="wrap"><h1>Small tools that show their work</h1>
 <p class="lead">Lazy Labs makes add-ons for Shopify and Google Forms™. Preview the survey wording or the email before it goes out. Every product keeps a dated changelog, and we reply to support requests within 2 business days.</p>
-<p class="cta"><a class="btn" href="#products">See our products <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v11M2 7l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><a class="more" href="#work">How we work</a></p>
+<div class="herobar"><p class="cta"><a class="btn" href="#products">See our products <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v11M2 7l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><a class="more" href="#work">How we work</a></p>
+<div class="switch" role="group" aria-label="Choose a product screen"><button type="button" data-view="pf" aria-pressed="true">Pollfold · results</button><button type="button" data-view="af" aria-pressed="false">Answerfinch · preview</button></div></div>
 <figure class="herofig" aria-label="Real product screens">
-<div class="switch" role="group" aria-label="Choose a product screen"><button type="button" data-view="pf" aria-pressed="true">Pollfold · results</button><button type="button" data-view="af" aria-pressed="false">Answerfinch · preview</button></div>
-<div class="view" data-view="pf"><p class="plabel"><b>Pollfold</b> Survey results in Shopify admin · demo data</p><div class="frame"><picture><source media="(max-width:600px)" srcset="assets/hero-pf-m.jpg" width="622" height="240"><img src="assets/hero-pf.jpg" width="1960" height="980" alt="Pollfold survey results in Shopify admin: answers, top answer, responding order value and order value by answer (demo data)"></picture></div></div>
+<div class="view" data-view="pf"><p class="plabel"><b>Pollfold</b> Survey results in Shopify admin · demo data</p><div class="frame"><picture><source media="(max-width:600px)" srcset="assets/hero-pf-m.jpg" width="622" height="240"><img src="assets/hero-pf.jpg" width="1960" height="1000" alt="Pollfold survey results in Shopify admin: answers, top answer, responding order value and order value by answer (demo data)"></picture></div></div>
 <div class="view" data-view="af" hidden><p class="plabel"><b>Answerfinch</b> Preview only · saving won’t email this past response · sample form</p><div class="frame"><picture><source media="(max-width:600px)" srcset="assets/af-card-m.jpg" width="560" height="660"><img src="assets/af-hero.jpg" width="1520" height="760" alt="Answerfinch rule editor with the email preview for a real past response (sample form)"></picture></div></div>
 </figure></div></div>
 <div class="log" id="recent"><div class="wrap"><div class="loghead"><h2>Recent changes</h2>
