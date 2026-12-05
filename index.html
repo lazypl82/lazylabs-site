@@ -7,120 +7,157 @@
 <meta name="description" content="Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms.">
 <meta name="robots" content="index,follow">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111215" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://lazylabshq.com/">
 <meta property="og:url" content="https://lazylabshq.com/">
-
 <link rel="preload" href="assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lazy Labs">
 <meta property="og:title" content="Lazy Labs: the studio behind Pollfold and Answerfinch">
 <meta property="og:description" content="Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms.">
 <meta property="og:locale" content="en_US">
-<!-- favicon and mark: wait for the Lazy Labs mark (on hold with the founder); the header uses a temporary wordmark -->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lazylabshq.com/#org","name":"Lazy Labs","alternateName":"레이지 랩스","legalName":"레이지 랩스","url":"https://lazylabshq.com/","foundingDate":"2026-10-14","taxID":"289-24-02816","founder":{"@type":"Person","name":"Seunghyeok Im","alternateName":"임승혁"},"address":{"@type":"PostalAddress","addressLocality":"Bucheon","addressRegion":"Gyeonggi-do","addressCountry":"KR"},"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"support@pollfold.com","name":"Pollfold"},{"@type":"ContactPoint","contactType":"customer support","email":"support@answerfinch.com","name":"Answerfinch"}],"sameAs":["https://apps.shopify.com/partners/sh-yim"]},{"@type":"SoftwareApplication","@id":"https://pollfold.com/#app","name":"Pollfold: Post-Purchase Survey","url":"https://pollfold.com/","applicationCategory":"BusinessApplication","operatingSystem":"Shopify","sameAs":["https://apps.shopify.com/pollfold-multi-store-survey"],"publisher":{"@id":"https://lazylabshq.com/#org"}},{"@type":"SoftwareApplication","@id":"https://answerfinch.com/#app","name":"Answerfinch","url":"https://answerfinch.com/","applicationCategory":"BusinessApplication","operatingSystem":"Google Workspace","sameAs":["https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339"],"publisher":{"@id":"https://lazylabshq.com/#org"}}]}
 </script>
 <style>
-/* VOICE everyday, plain and exact
-   IDEA a sheet of paper folded once: the Pollfold corner and the Answerfinch bird are folds of the same sheet
-   PICTURE one folded sheet with a paper finch on it, flat planes, one light from the top left; yellow only on the fold and the beak
-   COLOUR ground #FAFAF8, paper #FFFFFF, ink #1B1B1F, soft ink #55534C, rule #E7E4DC, fold yellow #FFB800 (<=5% of the screen)
-   TYPE Figtree 600/400 (OFL)
-   LAYOUT 12-column grid, 1200px; hero text cols 1-6, picture 7-12; products as an auto-fill grid that grows with each product */
+/* VOICE plain and exact; IDEA small tools that show their work; PICTURE real product screens only, no illustration
+   COLOUR warm neutrals n0-n9, ink #18181B, one yellow point #FFB800 (wordmark dot, hover underline, focus ring)
+   TYPE Figtree (OFL) 108 / 60 / 40 / 22 / 17 / 15 / 13; MOTION panels open from their header 200ms, close instantly */
 @font-face{font-family:"Figtree";font-weight:400;font-display:swap;src:url("assets/fonts/Figtree-Regular.woff2") format("woff2")}
 @font-face{font-family:"Figtree";font-weight:500;font-display:swap;src:url("assets/fonts/Figtree-Medium.woff2") format("woff2")}
 @font-face{font-family:"Figtree";font-weight:600;font-display:swap;src:url("assets/fonts/Figtree-SemiBold.woff2") format("woff2")}
 @font-face{font-family:"Figtree";font-weight:700;font-display:swap;src:url("assets/fonts/Figtree-Bold.woff2") format("woff2")}
-:root{--a-paper:#ffffff;--a-shade:#efece5;--a-ground:#f6f4ef;--a-ink:#1b1b1f;--a-rule:#e2ded4;--ground:#fafaf8;--paper:#ffffff;--ink:#1b1b1f;--soft:#55534c;--mute:#706d64;--rule:#e7e4dc;--fold:#ffb800;--fold-d:#e2a200;--shade:#efece5;--link:#1b1b1f;
---sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px}
-@media (prefers-color-scheme:dark){:root{--ground:#141416;--paper:#1b1b1e;--ink:#f1efe9;--soft:#c4c1b8;--mute:#9a978e;--rule:#2c2b2f;--shade:#0e0e10;--link:#f1efe9}}
-*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:clip}
-a{color:var(--link);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1.5px;text-underline-offset:4px}
+:root{--n0:#ffffff;--n1:#fbfaf8;--n2:#f4f2ee;--n3:#e9e6df;--n4:#d9d5cb;--n7:#64615a;--n9:#18181b;
+--ground:var(--n1);--band:var(--n2);--paper:var(--n0);--ink:var(--n9);--soft:var(--n7);--rule:var(--n3);--rule2:var(--n4);--fold:#ffb800;--under:#f1eee8;--hover:#f1eee8;
+--sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;interpolate-size:allow-keywords}
+@media (prefers-color-scheme:dark){:root{--ground:#111113;--band:#161618;--paper:#19191c;--ink:#f3f1eb;--soft:#a8a49a;--rule:#28282c;--rule2:#3a3a3f;--under:#2c2c31;--hover:#242428}}
+*{box-sizing:border-box;min-width:0}html{background:var(--ground);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);text-decoration-thickness:1.5px;text-underline-offset:4px}
 a:hover{text-decoration-color:var(--fold)}
-a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--fold);border-radius:3px}
-:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+a:focus-visible,.btn:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--fold);border-radius:4px}
 img{max-width:100%;height:auto;display:block}
-.wrap{max-width:1200px;margin:0 auto;padding:0 max(24px,4vw)}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;background:var(--paper);padding:8px 12px;z-index:9}
-header{background:var(--ground)}
-header .wrap{display:flex;align-items:center;gap:var(--s4);height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px;letter-spacing:-.01em;color:var(--ink);text-decoration:none;margin-right:auto}
-header nav{display:flex;gap:28px;font-size:15px;font-weight:500}header nav a,.lang{color:var(--soft);text-decoration:none}header nav a:hover,.lang:hover{color:var(--ink)}
-.lang{font-size:15px;font-weight:500}
-.hero{background:var(--ground);border-bottom:1px solid var(--rule)}
-.hero .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3);align-items:center;padding-top:var(--s6);padding-bottom:var(--s6)}
-.hero .text{grid-column:1/7}.hero .fig{grid-column:7/13}
-h1{font-weight:600;font-size:clamp(36px,4.2vw,54px);line-height:1.08;letter-spacing:-.022em;margin:0;text-wrap:balance}
-:lang(ko) h1{line-height:1.25;letter-spacing:-.02em}
-.lead{font-size:19px;line-height:1.55;color:var(--soft);margin:var(--s3) 0 var(--s4);max-width:44ch}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3)}
-.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:16px;padding:13px 20px;border-radius:8px}
-.btn:hover{color:var(--paper);box-shadow:inset 0 -3px 0 var(--fold)}
-.cta .more{font-weight:500}
-.fig svg{width:100%;height:auto;display:block;max-height:460px}
-section .wrap{padding-top:var(--s7);padding-bottom:var(--s7)}
-section+section .wrap{border-top:1px solid var(--rule)}
-.sechead{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3);align-items:end;margin-bottom:var(--s5)}
-.sechead h2{grid-column:1/6;font-weight:600;font-size:clamp(28px,2.8vw,36px);line-height:1.15;letter-spacing:-.015em;margin:0}
-.sechead p{grid-column:7/13;margin:0;color:var(--soft);font-size:18px;max-width:46ch}
-.sechead.stack{display:block}.sechead.stack h2{margin-bottom:var(--s3)}.sechead.stack p{max-width:64ch;color:var(--ink);font-size:20px;line-height:1.55}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:var(--s3)}
-.card{border:1px solid var(--rule);border-radius:14px;background:var(--paper);padding:var(--s4);display:flex;flex-direction:column}
-.card .top{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s3)}
-.card .top img{width:56px;height:56px;border-radius:13px}
-@media (prefers-color-scheme:dark){.card .top img{box-shadow:0 0 0 1px var(--rule)}.fig svg>path:nth-child(1){fill:#0c0c0e}}
-.card h3{margin:0;font-weight:600;font-size:24px;letter-spacing:-.01em;line-height:1.2}
-.card .plat{display:block;font-size:14px;color:var(--mute);font-weight:500;margin-top:2px}
-.card .what{margin:0 0 var(--s3);font-size:17px}
-.card dl{display:grid;grid-template-columns:max-content 1fr;gap:10px var(--s3);margin:0 0 var(--s3);padding-top:var(--s3);border-top:1px solid var(--rule);font-size:15px}
-.card dt{color:var(--mute)}.card dd{margin:0}
-.card .links{list-style:none;margin:auto 0 0;padding:var(--s2) 0 0;display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:15px;font-weight:600}
-.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s5);margin:0;padding:0;list-style:none}
-.work li{padding:var(--s3) 0;border-top:1px solid var(--rule)}
-.work h3{margin:0 0 4px;font-weight:600;font-size:18px;letter-spacing:-.005em}
-.work p{margin:0 0 var(--s1);color:var(--soft);font-size:16px}
-.work .ev{font-size:14px;font-weight:600;display:flex;flex-wrap:wrap;gap:4px var(--s2)}
-.company{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3)}
-.company .facts{grid-column:1/8}.company .legal{grid-column:9/13}
-.company h3{font-weight:600;font-size:15px;color:var(--mute);margin:0 0 var(--s2)}
-table{border-collapse:collapse;font-size:15px;width:100%}
-th,td{text-align:left;border-top:1px solid var(--rule);padding:12px 0;vertical-align:top}th{width:13em;font-weight:500;color:var(--mute);padding-right:var(--s2)}
-.legal p{margin:0 0 var(--s2);font-size:15px}.legal b{display:block;font-weight:600;margin-bottom:2px}
-footer{background:var(--ground);border-top:1px solid var(--rule)}footer .wrap{padding-top:var(--s4);padding-bottom:var(--s5);color:var(--mute);font-size:14px}
-footer p{margin:0 0 6px;max-width:100ch}footer .nw{white-space:nowrap}
-@media (max-width:960px){.hero .text,.hero .fig{grid-column:1/-1}.hero .fig{order:-1;max-width:520px}.sechead h2,.sechead p{grid-column:1/-1}.work{grid-template-columns:1fr}.company .facts,.company .legal{grid-column:1/-1}header nav{display:none}}
-@media (max-width:480px){section .wrap{padding-top:var(--s6);padding-bottom:var(--s6)}.hero .wrap{padding-top:var(--s4);padding-bottom:var(--s5)}.card{padding:var(--s3)}
-table,tbody,tr,th,td{display:block;width:auto}th{padding:12px 0 0}td{border-top:0;padding:2px 0 12px}.card dl{grid-template-columns:1fr;gap:2px}.card dd{margin-bottom:8px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(24px,4vw)}
+header{background:var(--ground)}header .wrap{display:flex;align-items:center;height:76px;gap:32px}
+.logo{display:flex;align-items:baseline;gap:2px;font-weight:700;font-size:21px;letter-spacing:-.035em;text-decoration:none;margin-right:auto}
+.logo .dot{width:7px;height:7px;border-radius:50%;background:var(--fold);display:inline-block}
+nav{display:flex;gap:28px;font-size:15px;font-weight:500}nav a{color:var(--soft);text-decoration:none}nav a:hover{color:var(--ink)}
+.menu{display:none}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+/* panels open from their own header; closing is instant so nothing inside stays reachable */
+details::details-content{block-size:0;opacity:0;overflow:clip;content-visibility:hidden}
+details[open]::details-content{block-size:auto;opacity:1;content-visibility:visible;transition:block-size 200ms cubic-bezier(.2,.7,.2,1),opacity 200ms cubic-bezier(.2,.7,.2,1),content-visibility 200ms allow-discrete}
+.chev{display:inline-block;width:14px;height:14px;transform:rotate(-90deg)}details[open]>summary .chev{transform:rotate(0);transition:transform 200ms cubic-bezier(.2,.7,.2,1)}
+/* hero */
+.hero{background:var(--ground)}.hero .wrap{padding-top:56px}
+h1{font-weight:600;font-size:clamp(40px,6.2vw,88px);line-height:.95;letter-spacing:-.048em;margin:0;max-width:11.5em;text-wrap:balance}
+.lead{font-size:19px;line-height:1.55;color:var(--soft);margin:24px 0 24px;max-width:60ch}
+.herobar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin:0 0 20px}.cta{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:16px;height:52px;padding:0 24px;border-radius:10px;transition:background .15s}
+.btn:hover{background:#000;color:#fff}.btn:active{transform:translateY(1px)}
+@media (prefers-color-scheme:dark){.btn:hover{background:#fff;color:#000}}
+.more{font-weight:500}
+.herofig{margin:0;padding-bottom:48px}
+.switch{display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:4px;background:var(--band);border-radius:10px;width:max-content;max-width:100%}
+.switch button{font:500 14px/1.2 var(--sans);color:var(--soft);background:none;border:0;border-radius:7px;padding:9px 14px;cursor:pointer}
+.switch button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:0 0 0 1px var(--soft)}
+.plabel{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:13px;color:var(--soft);margin:0 0 10px}.plabel b{font-weight:600;color:var(--ink)}
+.view[hidden]{display:none}
+/* screen frames: 1px border, radius, no shadow; a 1px folded top-right corner is the only trace of paper */
+.frame{position:relative;margin:0;border:1px solid var(--rule2);border-radius:14px;overflow:hidden;background:#fff}
+.frame::after{content:"";position:absolute;top:-1px;right:-1px;width:22px;height:22px;background:linear-gradient(225deg,var(--fold-bg,var(--ground)) 0 calc(50% - .5px),var(--rule2) calc(50% - .5px) calc(50% + .5px),var(--under) calc(50% + .5px));border-bottom-left-radius:2px}
+.hero .frame{max-height:560px}.hero .frame img{width:100%;height:auto}.hero .view[data-view="af"] .frame{max-width:880px}
+@media (prefers-color-scheme:dark){.frame img{filter:brightness(.94)}}
+figcaption{font-size:13px;color:var(--soft);margin:0 0 10px}
+/* P2 dated record rows */
+.log{background:var(--paper);border-top:1px solid var(--rule)}.log .wrap{padding-top:40px;padding-bottom:40px}
+.loghead{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}.loghead h2{font-size:15px;font-weight:600;margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:4px}
+.filters button{font:500 14px/1 var(--sans);color:var(--soft);background:none;border:1px solid transparent;border-radius:8px;padding:8px 12px;cursor:pointer}
+.filters button[aria-pressed=true]{color:var(--ink);border-color:var(--soft);background:var(--paper)}
+.rows{list-style:none;margin:0;padding:0}.rows li{display:block}.rows li[hidden]{display:none}
+.rows li a{display:grid;grid-template-columns:8.5em 8em 1fr auto;gap:16px;align-items:baseline;padding:11px 10px;margin:0 -10px;border-top:1px solid var(--rule);border-radius:6px;text-decoration:none;transition:background 120ms}
+.rows li:first-child a{border-top-color:transparent}.rows li a:hover{background:var(--hover)}
+.rows time{color:var(--soft);font-variant-numeric:tabular-nums;font-size:15px}.rows .p{color:var(--soft);font-weight:500;font-size:15px}.rows .t{font-size:15.5px}.rows .go2{color:var(--soft);font-size:14px}
+/* sections */
+section .wrap{padding-top:120px;padding-bottom:120px}section.band{background:var(--band)}
+h2.big{font-weight:600;font-size:clamp(36px,4.4vw,60px);line-height:1;letter-spacing:-.035em;margin:0 0 16px}
+.sublead{font-size:19px;color:var(--soft);margin:0 0 64px;max-width:52ch}
+/* products: one unfolding row each, so the list grows to N without changing shape */
+.prod{border-top:1px solid var(--rule)}
+.prod>summary{display:grid;grid-template-columns:72px 1fr auto;gap:24px;align-items:center;padding:28px 0}
+.prod .mark{width:72px;height:72px;border-radius:17px}@media (prefers-color-scheme:dark){.prod .mark{box-shadow:0 0 0 1px var(--rule2)}}
+.prod h3{margin:0;font-size:40px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.prod .plat{display:block;margin-top:6px;font-size:15px;color:var(--soft);font-weight:500}
+.prod .open{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;white-space:nowrap}
+.prod .when-open{display:none}.prod[open] .when-open{display:inline}.prod[open] .when-closed{display:none}
+.pl{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:baseline;margin:-12px 0 28px 96px;font-size:15px;font-weight:500}.pl .go{font-weight:600;text-decoration-color:currentColor}
+.prodlist{border-bottom:1px solid var(--rule)}
+.pbody{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:0 0 56px}
+.ptext{grid-column:1/6}.pshot{grid-column:6/13;margin:0}.pshot .frame{--fold-bg:var(--paper)}
+.value{font-size:22px;line-height:1.4;letter-spacing:-.01em;margin:0 0 28px;max-width:26ch}
+.facts{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.facts li{padding:12px 0;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.5}.facts b{font-weight:600}.facts span{color:var(--soft)}
+.ptext h4{font-size:13px;font-weight:600;margin:32px 0 6px;color:var(--soft)}
+.ptext .rows li a{grid-template-columns:7.5em 1fr;padding:9px 8px;margin:0 -8px}
+/* commitments: two fixed columns so opening one never moves another */
+.commits{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:start}.commits .col{display:flex;flex-direction:column}
+.commit{border-top:1px solid var(--rule2)}.commit:last-child{border-bottom:1px solid var(--rule2)}
+.commit>summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-size:19px;font-weight:600;letter-spacing:-.012em}
+.cbody{padding:0 0 24px}.cbody p{margin:0 0 12px;color:var(--soft)}
+.nn{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:4px 0 14px;padding:14px 16px;border:1px solid var(--rule2);border-radius:10px;font-size:15px;background:var(--paper)}.nn dt{color:var(--soft)}.nn dd{margin:0}
+/* studio */
+.studio{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.about{grid-column:1/7;font-size:22px;line-height:1.5;margin:0;letter-spacing:-.01em}
+.facts2{grid-column:8/13;margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:15px}.facts2 dt{color:var(--soft)}.facts2 dd{margin:0}
+.legal{grid-column:8/13;font-size:15px;margin-top:16px}.legal p{margin:0 0 10px}.legal b{font-weight:600;margin-right:10px}
+footer{background:var(--ground);border-top:1px solid var(--rule)}footer .wrap{padding-top:32px;padding-bottom:48px;color:var(--soft);font-size:14px}footer p{margin:0 0 6px;max-width:110ch}footer .nw{white-space:nowrap}
+@media (max-width:960px){nav{display:none}.menu{display:block;position:relative}
+.menu summary{font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px;border:1px solid var(--rule2)}
+.menu[open] div{position:absolute;right:0;top:44px;background:var(--paper);border:1px solid var(--rule2);border-radius:10px;padding:8px;display:grid;min-width:180px;z-index:5}.menu div a{padding:10px 12px;text-decoration:none;font-weight:500}
+.pbody,.studio,.commits{grid-template-columns:minmax(0,1fr)}.ptext,.pshot,.about,.facts2,.legal{grid-column:1/-1}.pshot{order:-1}
+.rows li a{grid-template-columns:auto 1fr;gap:2px 12px}.rows .t{grid-column:1/-1}.rows .go2{display:none}
+.prod>summary{grid-template-columns:56px 1fr}.prod .mark{width:56px;height:56px;border-radius:13px}.prod .open{grid-column:2}.prod h3{font-size:30px}.pl{margin-left:80px}}
+@media (max-width:480px){.hero .wrap{padding-top:32px}.lead{font-size:17px;margin:20px 0}.cta{gap:16px}.herobar{margin-bottom:16px}.btn{height:48px;padding:0 18px}
+section .wrap{padding-top:72px;padding-bottom:72px}.value{font-size:19px}.about{font-size:19px}.pl{margin-left:0;margin-top:0}.switch{width:100%}.switch button{flex:1 1 auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after,details::details-content{transition:none!important}.btn:active{transform:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a class="logo" href="https://lazylabshq.com/"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 1h24v15l-9 9H1z" fill="currentColor"/><path d="M25 16h-9v9z" fill="#ffb800"/></svg>lazy labs</a>
-<nav aria-label="Sections"><a href="#products">Products</a><a href="#work">How we work</a><a href="#company">Company</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="./" aria-label="Lazy Labs home">lazy labs<span class="dot" aria-hidden="true"></span></a>
+<nav aria-label="Sections"><a href="#products">Products</a><a href="#recent">Changes</a><a href="#work">How we work</a><a href="#studio">Studio</a></nav>
+<details class="menu"><summary>Menu</summary><div><a href="#products">Products</a><a href="#recent">Changes</a><a href="#work">How we work</a><a href="#studio">Studio</a></div></details></div></header>
 <main id="main">
-<div class="hero"><div class="wrap">
-<div class="text"><h1>Software that does one job well, inside tools you already use</h1>
-<p class="lead">Lazy Labs is a software studio in Bucheon, South Korea. Our products work inside Shopify and Google Forms™.</p>
-<p class="cta"><a class="btn" href="#products">See our products</a><a class="more" href="#work">How we work</a></p></div>
-<div class="fig" aria-hidden="true"><svg viewBox="0 0 560 460" role="img"><path d="M70 52h360v268l-92 92H70z" fill="var(--a-shade)" transform="translate(14 14)"/><path d="M70 52h360v268l-92 92H70z" fill="var(--a-paper)" stroke="var(--a-rule)" stroke-width="1.5"/><path d="M430 320h-92v92z" fill="#ffb800"/><path d="M430 320h-92l6 6h80z" fill="#e2a200"/><!-- the Answerfinch finch, traced from the mark and folded into flat facets; light from the top left --><g transform="translate(-6 -27) scale(.95)"><polygon points="99,383 296,232 360,240 344,277 282,333 190,356" fill="#e9e5db" stroke="#d9d4c8" stroke-width="1.5" stroke-linejoin="round"/><polygon points="99,383 103,290 158,180 296,232" fill="#ffffff" stroke="#d9d4c8" stroke-width="1.5" stroke-linejoin="round"/><polygon points="158,180 272,127 296,232" fill="#fbfaf6" stroke="#d9d4c8" stroke-width="1.5" stroke-linejoin="round"/><polygon points="272,127 343,148 356,163 358,215 360,240 296,232" fill="#f3f0e8" stroke="#d9d4c8" stroke-width="1.5" stroke-linejoin="round"/><polygon points="122,326 194,255 268,233 214,305" fill="#1b1b1f"/><polygon points="356,163 410,195 358,215" fill="#ffb800"/><circle cx="308" cy="190" r="9" fill="#1b1b1f"/></g></svg></div>
-</div></div>
-<section id="products"><div class="wrap">
-<div class="sechead"><h2>Products</h2><p>Each product does one job inside the platform it runs on.</p></div>
-<div class="grid"><article class="card"><div class="top"><img src="assets/pf-mark-256.png" width="56" height="56" alt=""><div><h3>Pollfold</h3><span class="plat">for Shopify</span></div></div><p class="what">Ask buyers how they found you after checkout and see the order count, order value and AOV behind each answer. With several stores, compare their answers side by side.</p><dl><dt>Who it is for</dt><dd>Shopify brands with one store or several, and agencies.</dd><dt>Price</dt><dd>The first store that collects responses in each store group is free. Each additional one is USD 29 every 30 days, billed by Shopify.</dd><dt>Available since</dt><dd>Shopify App Store, 2 December 2026</dd><dt>Latest update</dt><dd>4 December 2026</dd></dl><ul class="links"><li><a href="https://pollfold.com/">Website</a></li><li><a href="https://apps.shopify.com/pollfold-multi-store-survey">Shopify App Store</a></li><li><a href="https://pollfold.com/changelog/">Changelog</a></li></ul></article><article class="card"><div class="top"><img src="assets/af-mark-256.png" width="56" height="56" alt=""><div><h3>Answerfinch</h3><span class="plat">for Google Forms™</span></div></div><p class="what">Send new Google Forms™ responses to you, your team or the respondent, based on their answers. Pro adds CC and BCC, addresses chosen by answer, and your own sender name and Reply‑To.</p><dl><dt>Who it is for</dt><dd>Teams that collect requests, sign-ups or orders with Google Forms.</dd><dt>Price</dt><dd>The free plan runs one rule at a time. Pro is USD 4 a month or USD 29 a year.</dd><dt>Available since</dt><dd>Google Workspace Marketplace, 14 November 2026</dd><dt>Latest update</dt><dd>4 December 2026</dd></dl><ul class="links"><li><a href="https://answerfinch.com/">Website</a></li><li><a href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339">Google Workspace Marketplace</a></li><li><a href="https://answerfinch.com/changelog/">Changelog</a></li></ul></article></div>
-</div></section>
-<section id="work"><div class="wrap">
-<div class="sechead"><h2>How we work</h2><p>Commitments you can check, each with the page that shows it.</p></div>
-<ul class="work"><li><div><h3>Dated changes</h3><p>Our changelogs list dated product updates and what changed.</p><p class="ev"><a href="https://pollfold.com/changelog/">Pollfold changelog</a><a href="https://answerfinch.com/changelog/">Answerfinch changelog</a></p></div></li><li><div><h3>Replies within 2 business days</h3><p>Each product has its own support address, and every email gets a reply within 2 business days.</p><p class="ev"><a href="mailto:support@pollfold.com">support@pollfold.com</a><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></p></div></li><li><div><h3>Notice before anything ends</h3><p>If we stop offering a product, we announce it at least 90 days ahead. Pollfold lets you export retained responses and available reports as CSV during the notice period; the Answerfinch notice explains how to export your rules and settings.</p><p class="ev"><a href="https://app.pollfold.com/terms">Pollfold terms</a><a href="https://answerfinch.com/terms.html">Answerfinch terms</a></p></div></li><li><div><h3>Data stays minimal</h3><p>Answerfinch processes responses inside your Google account. Pollfold does not ask buyers for a name, email, phone or address.</p><p class="ev"><a href="https://pollfold.com/data/">What Pollfold reads</a><a href="https://answerfinch.com/privacy.html">Answerfinch privacy</a></p></div></li><li><div><h3>Price changes are announced</h3><p>Pollfold gives at least 30 days’ notice in the app before a price change applies to you.</p><p class="ev"><a href="https://app.pollfold.com/terms">Pollfold terms</a></p></div></li><li><div><h3>Our pricing principle</h3><p>The same value as established tools, at a lower price, with the details finished.</p><p class="ev"><a href="https://pollfold.com/#pricing">Pollfold pricing</a><a href="https://answerfinch.com/#pricing">Answerfinch pricing</a></p></div></li></ul>
-</div></section>
-<section id="company"><div class="wrap">
-<div class="sechead stack"><h2>Company</h2><p>Lazy Labs began in October 2026 and has since released Answerfinch on the Google Workspace Marketplace and Pollfold on the Shopify App Store. The aim is the same value as established tools, at a lower price, with the details finished: errors you can act on, previews before anything is sent, and copy that says exactly what happens. The commitments above are how we hold ourselves to that.</p></div>
-<div class="company"><div class="facts"><h3>Business information</h3><table><tr><th>Founded</th><td>October 2026</td></tr><tr><th>Business name</th><td>Lazy Labs (레이지 랩스)</td></tr><tr><th>Business type</th><td>Sole proprietorship, Republic of Korea</td></tr><tr><th>Representative</th><td>Seunghyeok Im</td></tr><tr><th>Business registration no.</th><td>289-24-02816</td></tr><tr><th>Location</th><td>Bucheon-si, Gyeonggi-do, Republic of Korea</td></tr><tr><th>Phone</th><td>0502-1945-2027</td></tr><tr><th>Contact</th><td><a href="mailto:support@pollfold.com">support@pollfold.com</a> (Pollfold)<br><a href="mailto:support@answerfinch.com">support@answerfinch.com</a> (Answerfinch)</td></tr></table></div>
-<div class="legal"><h3>Legal</h3><p><b>Pollfold</b><a href="https://app.pollfold.com/terms">Terms</a> · <a href="https://app.pollfold.com/privacy-policy">Privacy policy</a> · <a href="https://app.pollfold.com/dpa">Data processing addendum</a> · <a href="https://pollfold.com/data/">What data Pollfold reads</a></p><p><b>Answerfinch</b><a href="https://answerfinch.com/terms.html">Terms</a> · <a href="https://answerfinch.com/privacy.html">Privacy policy</a></p></div></div>
-</div></section>
+<div class="hero"><div class="wrap"><h1>Small tools that show their work</h1>
+<p class="lead">Lazy Labs makes add-ons for Shopify and Google Forms™. Preview the survey wording or the email before it goes out. Every product keeps a dated changelog, and we reply to support requests within 2 business days.</p>
+<div class="herobar"><p class="cta"><a class="btn" href="#products">See our products <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v11M2 7l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><a class="more" href="#work">How we work</a></p>
+<div class="switch" role="group" aria-label="Choose a product screen"><button type="button" data-view="pf" aria-pressed="true">Pollfold · results</button><button type="button" data-view="af" aria-pressed="false">Answerfinch · preview</button></div></div>
+<figure class="herofig" aria-label="Real product screens">
+<div class="view" data-view="pf"><p class="plabel"><b>Pollfold</b> Survey results in Shopify admin · demo data</p><div class="frame"><picture><source media="(max-width:600px)" srcset="assets/hero-pf-m.jpg" width="622" height="240"><img src="assets/hero-pf.jpg" width="1960" height="1000" alt="Pollfold survey results in Shopify admin: answers, top answer, responding order value and order value by answer (demo data)"></picture></div></div>
+<div class="view" data-view="af" hidden><p class="plabel"><b>Answerfinch</b> Preview only · saving won’t email this past response · sample form</p><div class="frame"><picture><source media="(max-width:600px)" srcset="assets/af-card-m.jpg" width="560" height="660"><img src="assets/af-hero.jpg" width="1520" height="760" alt="Answerfinch rule editor with the email preview for a real past response (sample form)"></picture></div></div>
+</figure></div></div>
+<div class="log" id="recent"><div class="wrap"><div class="loghead"><h2>Recent changes</h2>
+<div class="filters" role="group" aria-label="Filter changes by product"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="pf" aria-pressed="false">Pollfold</button><button type="button" data-f="af" aria-pressed="false">Answerfinch</button></div></div>
+<p id="rowsnote" class="sr" aria-live="polite">Showing all products.</p>
+<ol class="rows"><li data-p="pf"><a href="https://pollfold.com/changelog/#2026-12-04"><time datetime="2026-12-04">4 Dec 2026</time><span class="p">Pollfold</span><span class="t">Three-step Free setup and a clearer editor</span><span class="go2" aria-hidden="true">→</span></a></li><li data-p="af"><a href="https://answerfinch.com/changelog/#v10-10-title"><time datetime="2026-12-04">4 Dec 2026</time><span class="p">Answerfinch</span><span class="t">A clearer editor and an optional review invitation</span><span class="go2" aria-hidden="true">→</span></a></li><li data-p="af"><a href="https://answerfinch.com/changelog/#v10-9-title"><time datetime="2026-12-03">3 Dec 2026</time><span class="p">Answerfinch</span><span class="t">Advanced delivery options for Pro</span><span class="go2" aria-hidden="true">→</span></a></li><li data-p="pf"><a href="https://pollfold.com/changelog/#2026-12-02"><time datetime="2026-12-02">2 Dec 2026</time><span class="p">Pollfold</span><span class="t">Public Shopify App Store launch</span><span class="go2" aria-hidden="true">→</span></a></li><li data-p="af"><a href="https://answerfinch.com/changelog/#v10-8-title"><time datetime="2026-12-01">1 Dec 2026</time><span class="p">Answerfinch</span><span class="t">Clearer guidance when a question is removed</span><span class="go2" aria-hidden="true">→</span></a></li><li data-p="pf"><a href="https://pollfold.com/changelog/#2026-11-17"><time datetime="2026-11-17">17 Nov 2026</time><span class="p">Pollfold</span><span class="t">More accurate Shopify billing status</span><span class="go2" aria-hidden="true">→</span></a></li><li data-p="pf"><a href="https://pollfold.com/changelog/#2026-11-06"><time datetime="2026-11-06">6 Nov 2026</time><span class="p">Pollfold</span><span class="t">Plan recognition after reinstalling</span><span class="go2" aria-hidden="true">→</span></a></li><li data-p="pf"><a href="https://pollfold.com/changelog/#2026-11-05"><time datetime="2026-11-05">5 Nov 2026</time><span class="p">Pollfold</span><span class="t">Clearer plan approval feedback</span><span class="go2" aria-hidden="true">→</span></a></li></ol></div></div>
+<section id="products"><div class="wrap"><h2 class="big">Products</h2><p class="sublead">Each product does one job inside the platform it runs on. Open one to see its screen and latest changes.</p>
+<div class="prodlist"><details class="prod" open><summary><img class="mark" src="assets/pf-mark-256.png" width="72" height="72" alt=""><div><h3>Pollfold</h3><span class="plat">Post-purchase surveys for Shopify</span></div><span class="open"><span class="when-closed">Show screen and changes</span><span class="when-open">Hide</span><svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></summary><div class="pbody"><div class="ptext"><p class="value">See the orders behind every answer to “How did you hear about us?”</p><ul class="facts"><li><b>Answers linked to orders.</b> <span>Order count, order value and AOV for each answer.</span></li><li><b>One store or several.</b> <span>Compare answers side by side when you run more stores.</span></li></ul><h4>Latest changes</h4><ul class="rows"><li data-p="pf"><a href="https://pollfold.com/changelog/#2026-12-04"><time datetime="2026-12-04">4 Dec 2026</time><span class="t">Three-step Free setup and a clearer editor</span></a></li><li data-p="pf"><a href="https://pollfold.com/changelog/#2026-12-02"><time datetime="2026-12-02">2 Dec 2026</time><span class="t">Public Shopify App Store launch</span></a></li><li data-p="pf"><a href="https://pollfold.com/changelog/#2026-11-17"><time datetime="2026-11-17">17 Nov 2026</time><span class="t">More accurate Shopify billing status</span></a></li></ul></div><figure class="pshot"><figcaption>Where your stores differ (two of three answers shown) · demo data</figcaption><div class="frame"><picture><source media="(max-width:600px)" srcset="assets/pf-card-m.jpg" width="600" height="330"><img src="assets/pf-card.jpg" width="1290" height="524" alt="Pollfold store comparison: Social media is 46.8% of answers at one store and 23.4% at another (demo data)" loading="lazy"></picture></div></figure></div></details><p class="pl"><a class="go" href="https://pollfold.com/">Pollfold for Shopify <span aria-hidden="true">→</span></a><a href="https://apps.shopify.com/pollfold-multi-store-survey">Shopify App Store</a><a href="https://pollfold.com/changelog/">Changelog</a></p><details class="prod"><summary><img class="mark" src="assets/af-mark-256.png" width="72" height="72" alt=""><div><h3>Answerfinch</h3><span class="plat">Email routing for Google Forms™</span></div><span class="open"><span class="when-closed">Show screen and changes</span><span class="when-open">Hide</span><svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></summary><div class="pbody"><div class="ptext"><p class="value">Send each Google Forms™ response to the right inbox, based on its answers.</p><ul class="facts"><li><b>Runs in your Google account.</b> <span>Responses are processed inside your own account.</span></li><li><b>Preview before you save.</b> <span>See the email for a real past response first.</span></li></ul><h4>Latest changes</h4><ul class="rows"><li data-p="af"><a href="https://answerfinch.com/changelog/#v10-10-title"><time datetime="2026-12-04">4 Dec 2026</time><span class="t">A clearer editor and an optional review invitation</span></a></li><li data-p="af"><a href="https://answerfinch.com/changelog/#v10-9-title"><time datetime="2026-12-03">3 Dec 2026</time><span class="t">Advanced delivery options for Pro</span></a></li><li data-p="af"><a href="https://answerfinch.com/changelog/#v10-8-title"><time datetime="2026-12-01">1 Dec 2026</time><span class="t">Clearer guidance when a question is removed</span></a></li></ul></div><figure class="pshot"><figcaption>Rule editor with a live email preview · sample form</figcaption><div class="frame"><picture><source media="(max-width:600px)" srcset="assets/af-card-m.jpg" width="560" height="660"><img src="assets/af-card.jpg" width="1520" height="880" alt="Answerfinch rule editor: refund requests go to billing@example.test, with a preview of the email (sample form)" loading="lazy"></picture></div></figure></div></details><p class="pl"><a class="go" href="https://answerfinch.com/">Answerfinch for Google Forms™ <span aria-hidden="true">→</span></a><a href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339">Workspace Marketplace</a><a href="https://answerfinch.com/changelog/">Changelog</a></p></div></div></section>
+<section id="work" class="band"><div class="wrap"><h2 class="big">How we work</h2><p class="sublead">Commitments you can check. Open one to see the rule and where it is written.</p>
+<div class="commits"><div class="col"><details class="commit"><summary>Dated changes<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary><div class="cbody"><p>Our changelogs list dated product updates and what changed.</p><p>Where it is written: <a href="https://pollfold.com/changelog/">Pollfold changelog</a> · <a href="https://answerfinch.com/changelog/">Answerfinch changelog</a></p></div></details><details class="commit"><summary>Replies within 2 business days<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary><div class="cbody"><p>Each product has its own support address. We reply to support requests within 2 business days.</p><p>Where it is written: <a href="mailto:support@pollfold.com">support@pollfold.com</a> · <a href="mailto:support@answerfinch.com">support@answerfinch.com</a></p></div></details><details class="commit"><summary>Price changes are announced first<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary><div class="cbody"><p>Pollfold announces a price change in the app at least 30 days before it applies to you.</p><dl class="nn"><dt>Announced</dt><dd>In the Pollfold app</dd><dt>Applies</dt><dd>At least 30 days after the announcement</dd></dl><p>Where it is written: <a href="https://app.pollfold.com/terms">Pollfold terms</a></p></div></details></div><div class="col"><details class="commit"><summary>Notice before anything ends<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary><div class="cbody"><p>If we stop offering a product, we announce it at least 90 days ahead.</p><dl class="nn"><dt>Announced</dt><dd>At least 90 days before the product closes</dd><dt>Export</dt><dd>Pollfold: CSV of retained responses and available reports during the notice period. Answerfinch: the notice explains how to export your rules and settings</dd></dl><p>Where it is written: <a href="https://app.pollfold.com/terms">Pollfold terms</a> · <a href="https://answerfinch.com/terms.html">Answerfinch terms</a></p></div></details><details class="commit"><summary>Data stays minimal<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary><div class="cbody"><p>Answerfinch processes responses inside your Google account. Pollfold does not ask buyers for a name, email, phone or address.</p><p>Where it is written: <a href="https://pollfold.com/data/">What Pollfold reads</a> · <a href="https://answerfinch.com/privacy.html">Answerfinch privacy</a></p></div></details><details class="commit"><summary>Our pricing goal<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary><div class="cbody"><p>We aim for the same value as established tools, at a lower price, with the details finished.</p><p>Where it is written: <a href="https://pollfold.com/#pricing">Pollfold pricing</a> · <a href="https://answerfinch.com/#pricing">Answerfinch pricing</a></p></div></details></div></div></div></section>
+<section id="studio"><span id="company"></span><div class="wrap"><h2 class="big" style="margin-bottom:56px">Studio</h2><div class="studio"><p class="about">Lazy Labs began in October 2026 in Bucheon, South Korea. We make add-ons that do one job inside the software people already run, and we hold ourselves to the commitments above.</p>
+<dl class="facts2"><dt>Founded</dt><dd>October 2026</dd><dt>Business name</dt><dd>Lazy Labs (레이지 랩스)</dd><dt>Business type</dt><dd>Sole proprietorship, Republic of Korea</dd><dt>Representative</dt><dd>Seunghyeok Im</dd><dt>Business registration no.</dt><dd>289-24-02816</dd><dt>Location</dt><dd>Bucheon-si, Gyeonggi-do, Republic of Korea</dd><dt>Phone</dt><dd>0502-1945-2027</dd></dl><div class="legal"><p><b>Pollfold</b><a href="https://app.pollfold.com/terms">Terms</a> · <a href="https://app.pollfold.com/privacy-policy">Privacy policy</a> · <a href="https://app.pollfold.com/dpa">Data processing addendum</a> · <a href="https://pollfold.com/data/">What data Pollfold reads</a></p><p><b>Answerfinch</b><a href="https://answerfinch.com/terms.html">Terms</a> · <a href="https://answerfinch.com/privacy.html">Privacy policy</a></p></div></div></div></section>
 </main>
 <footer><div class="wrap"><p>Lazy Labs (레이지 랩스) · Representative: Seunghyeok Im · Business registration no. <span class="nw">289-24-02816</span> · Bucheon-si, Gyeonggi-do · Tel. <span class="nw">0502-1945-2027</span> · support@pollfold.com · support@answerfinch.com</p><p>Google Forms™ is a trademark of Google LLC. Shopify is a trademark of Shopify Inc. Lazy Labs is not affiliated with Google or Shopify.</p></div></footer>
+<script>(()=>{const q=(s,r=document)=>[...r.querySelectorAll(s)];
+q('.switch button').forEach(b=>b.addEventListener('click',()=>{q('.switch button').forEach(x=>x.setAttribute('aria-pressed',x===b));q('.herofig .view').forEach(v=>{v.hidden=v.dataset.view!==b.dataset.view;});}));
+q('.filters button').forEach(b=>b.addEventListener('click',()=>{q('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;
+ q('#recent .rows li').forEach(li=>{li.hidden=f!=='all'&&li.dataset.p!==f;});document.getElementById('rowsnote').textContent=f==='all'?'Showing all products.':'Showing '+b.textContent+' only.';}));
+// a closing panel hands focus back to its summary so Tab never lands inside it
+q('details').forEach(d=>d.addEventListener('toggle',()=>{if(!d.open&&d.contains(document.activeElement)&&document.activeElement.tagName!=='SUMMARY')d.querySelector('summary').focus();}));
+})();</script>
 </body>
 </html>
