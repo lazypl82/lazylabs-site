@@ -8,11 +8,11 @@
 
 ## Products
 
-- [Pollfold](https://pollfold.com/): post-purchase surveys for Shopify stores, with order value by answer and store-by-store comparison.
+- [Pollfold](https://pollfold.com/): post-purchase surveys for Shopify stores, with order value by answer and store-by-store comparison. For new installs, Free covers the first store that runs surveys, up to 100 responses in any 30 days; Solo is USD 12 every 30 days; each extra store that runs surveys uses Standard at USD 29 every 30 days. Pollfold stores survey responses in its database hosted by Hetzner in Germany.
 - [Pollfold App Store listing](https://apps.shopify.com/pollfold-multi-store-survey)
 - [Pollfold changelog](https://pollfold.com/changelog/)
 - [Pollfold data and permissions](https://pollfold.com/data/)
-- [Answerfinch](https://answerfinch.com/): email routing based on answers in Google Forms.
+- [Answerfinch](https://answerfinch.com/): a Google Forms add-on that sends an email when a response matches your rule. Free runs one rule at a time; Pro is USD 4 a month or USD 29 a year and adds up to 10 recipients in total across To, CC and BCC, To addresses by answer and a custom sender name. Answerfinch processes form responses in Google Apps Script, not on Lazy Labs servers.
 - [Answerfinch Marketplace listing](https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339)
 - [Answerfinch changelog](https://answerfinch.com/changelog/)
 - [Answerfinch privacy policy](https://answerfinch.com/privacy.html)
