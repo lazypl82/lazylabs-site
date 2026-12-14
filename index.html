@@ -109,6 +109,7 @@ a:hover{text-decoration-color:var(--gold)}
 .feature .lock{display:flex;align-items:center;gap:12px;margin:28px 0 0;color:var(--nink);font-weight:500;font-size:18px}
 .feature .lock img{width:40px;height:40px;border-radius:50%}.feature .lock img.sq{border-radius:10px}
 .feature .lock small{display:block;font-weight:400;font-size:14px;color:var(--nsoft)}
+.feature .lock a{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}.feature .lock b{font-weight:500}.feature .lock a:hover b{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
 .feature .go{display:inline-block;margin-top:18px;font-size:16px;font-weight:500;color:var(--nink)}
 .shot{margin:0;justify-self:end;width:min(100%,calc((100svh - 120px) * var(--ar,1.226)))}
 .shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #3a3a3f}
@@ -128,6 +129,7 @@ a:hover{text-decoration-color:var(--gold)}
 .row span{font-size:15px;color:var(--soft)}
 .row p{margin:4px 0 0;font-size:16px;color:var(--body);line-height:1.45}
 .row a:hover b{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
+.row li{display:grid;grid-template-rows:1fr auto;justify-items:center;gap:12px}.row li>a:first-child{align-content:start}.row a.store{display:inline;width:auto;font-size:15px;color:var(--body);text-decoration:underline;text-decoration-color:var(--soft);text-underline-offset:4px}.row a.store:hover{color:var(--head)}
 
 .lately{max-width:760px;margin:0 auto;padding:0 var(--m) clamp(72px,8vw,120px)}
 .lately h2{margin:0 0 18px;font-size:22px;text-align:center}
@@ -149,7 +151,7 @@ a:hover{text-decoration-color:var(--gold)}
 .help :focus-visible{outline-color:var(--nink)}
 
 @media (max-width:760px){
- .top nav{display:none}
+ .top nav{gap:18px;font-size:14px}.top nav .sec{display:none}
  .night{--F:72px}
  .scene{grid-template-columns:minmax(0,1fr);min-height:0;padding-left:var(--m);padding-right:var(--m);padding-top:16px;padding-bottom:calc(var(--F) + 24px);gap:28px}
  .feature h1{font-size:clamp(40px,11vw,52px)}
@@ -163,15 +165,15 @@ a:hover{text-decoration-color:var(--gold)}
 <section class="night" id="scene" aria-labelledby="h1">
  <header class="top">
   <a class="wm" href="./" aria-label="Lazy Labs home">lazy labs<i></i></a>
-  <nav aria-label="Sections"><a href="#products">Products</a><a href="#lately">Lately</a><a href="#help">Help</a></nav>
+  <nav aria-label="Products and sections"><a href="https://pollfold.com/">Pollfold</a><a href="https://answerfinch.com/">Answerfinch</a><a class="sec" href="#lately">Lately</a><a class="sec" href="#help">Help</a></nav>
  </header>
  <div class="scene">
   <div class="feature">
-   <p class="new"><span class="dot" aria-hidden="true"></span>New · <time datetime="2026-12-07">7 Dec 2026</time></p>
-   <h1 id="h1">A clearer first test and Free status.</h1>
-   <p class="what">Send yourself a test and see “Test sent” when Google accepts it.</p>
-   <p class="lock"><img src="assets/af-mark.svg" width="40" height="40" alt=""><span>Answerfinch<small>for Google Forms™</small></span></p>
-   <a class="go" href="https://answerfinch.com/changelog/#v10-15">What changed</a>
+   <p class="new"><span class="dot" aria-hidden="true"></span>New · <time datetime="2026-12-14">14 Dec 2026</time></p>
+   <h1 id="h1">A first test from a running rule.</h1>
+   <p class="what">When your running rule is eligible for a first test, send one to yourself from its rule card.</p>
+   <p class="lock"><a href="https://answerfinch.com/"><img src="assets/af-mark.svg" width="40" height="40" alt=""><span><b>Answerfinch</b><small>for Google Forms™</small></span></a></p>
+   <a class="go" href="https://answerfinch.com/changelog/#v10-16">What changed</a>
   </div>
   <figure class="shot" style="--ar:1.226"><img src="assets/af-editor-3x.jpg" srcset="assets/af-editor-1140.jpg 1140w, assets/af-editor-3x.jpg 2280w" sizes="(max-width: 760px) calc(100vw - 40px), 58vw" width="2280" height="1860" alt="Answerfinch rule editor: rule Refund requests, condition Request type is equal to Refund, and an email preview that matches the condition (sample data)."></figure>
  </div>
@@ -182,17 +184,17 @@ a:hover{text-decoration-color:var(--gold)}
 <section class="wrap objects" id="products" aria-labelledby="h-products">
  <h2 id="h-products">Lazy Labs makes small add-ons that do one job each.</h2>
  <ul class="row">
-  <li><a href="https://pollfold.com/"><img src="assets/pf-mark-256.png" width="112" height="112" alt=""><b>Pollfold</b><span>for Shopify</span><p>Shows the order value behind each answer to “How did you hear about us?”</p></a></li>
-  <li class="af"><a href="https://answerfinch.com/"><img src="assets/af-mark.svg" width="112" height="112" alt=""><b>Answerfinch</b><span>for Google Forms™</span><p>Emails the answers when a response matches your rule.</p></a></li>
+  <li><a href="https://pollfold.com/"><img src="assets/pf-mark-256.png" width="112" height="112" alt=""><b>Pollfold</b><span>for Shopify</span><p>Shows the order value behind each answer to “How did you hear about us?”</p></a><a class="store" href="https://apps.shopify.com/pollfold-multi-store-survey">Shopify App Store</a></li>
+  <li class="af"><a href="https://answerfinch.com/"><img src="assets/af-mark.svg" width="112" height="112" alt=""><b>Answerfinch</b><span>for Google Forms™</span><p>Emails the answers when a response matches your rule.</p></a><a class="store" href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339">Google Workspace Marketplace</a></li>
  </ul>
 </section>
 
 <section class="lately" id="lately" aria-labelledby="h-lately">
  <h2 id="h-lately">Lately</h2>
  <ol>
+  <li><a href="https://answerfinch.com/changelog/#v10-16"><span class="date"><time datetime="2026-12-14">14 Dec 2026</time></span><span class="p">Answerfinch</span><span class="t">A first test from a running rule</span></a></li>
   <li><a href="https://answerfinch.com/changelog/#v10-15"><span class="date"><time datetime="2026-12-07">7 Dec 2026</time></span><span class="p">Answerfinch</span><span class="t">A clearer first test and Free status</span></a></li>
   <li><a href="https://answerfinch.com/changelog/#v10-14"><span class="date"><time datetime="2026-12-07">7 Dec 2026</time></span><span class="p">Answerfinch</span><span class="t">Clearer sending limits and matching previews</span></a></li>
-  <li><a href="https://pollfold.com/changelog/#2026-12-06-plan-wording"><span class="date"><time datetime="2026-12-06">6 Dec 2026</time></span><span class="p">Pollfold</span><span class="t">Plain plan wording and a clear recovery key confirmation</span></a></li>
  </ol>
 </section>
 </main>
