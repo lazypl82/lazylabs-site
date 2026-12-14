@@ -102,6 +102,8 @@ a:hover{text-decoration-color:var(--gold)}
 .top nav{display:flex;gap:26px;font-size:15px}.top nav a{text-decoration:none;color:var(--nsoft)}.top nav a:hover{color:var(--nink)}
 .scene{max-width:1800px;margin:0 auto;padding:0 clamp(20px,2.4vw,40px) calc(var(--F) * .5) var(--m);box-sizing:border-box;min-height:calc(100svh - 76px);
  display:grid;grid-template-columns:minmax(340px,4fr) minmax(0,8fr);gap:clamp(32px,4vw,72px);align-items:center}
+/* 2026-12-14 one-second test (#48): what the company does, first thing in the hero. Copy Shaula, Acrux PASS. */
+.feature .who{margin:0 0 22px;font-size:clamp(19px,1.6vw,22px);line-height:1.35;font-weight:500;color:var(--nink);max-width:30ch}
 .feature .new{display:flex;align-items:center;gap:10px;margin:0;font-size:15px;color:var(--nsoft)}
 .feature .new time{color:var(--nbody);font-variant-numeric:tabular-nums}
 .feature h1{margin:18px 0 0;color:var(--nink);font-size:clamp(44px,min(4.6vw,9vh),84px);line-height:1;letter-spacing:-.032em}
@@ -173,6 +175,7 @@ a:hover{text-decoration-color:var(--gold)}
  </header>
  <div class="scene">
   <div class="feature">
+   <p class="who">Lazy Labs makes small add-ons for Shopify and Google Forms™.</p>
    <p class="new"><span class="dot" aria-hidden="true"></span>New · <time datetime="2026-12-14">14 Dec 2026</time></p>
    <h1 id="h1">A first test from a running rule.</h1>
    <p class="what">When your running rule is eligible for a first test, send one to yourself from its rule card.</p>
