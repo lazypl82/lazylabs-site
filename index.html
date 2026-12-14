@@ -137,6 +137,8 @@ a:hover{text-decoration-color:var(--gold)}
 .lately a{display:grid;grid-template-columns:8.5em 7.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);text-decoration:none;align-items:baseline}
 .lately .p{color:var(--soft);font-size:15px}.lately .t{color:var(--head)}
 .lately a:hover .t{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+/* 2026-12-14 lazylabs-ops#52: company facts (Shaula copy, Acrux PASS) in the Lately column. */
+.about{max-width:760px;margin:0 auto;padding:0 var(--m) clamp(72px,8vw,120px)}.about h2{margin:0 0 18px;font-size:22px;text-align:center}.about p{margin:0 0 12px;color:var(--body);font-size:16px;line-height:1.6}.about a{color:var(--head);text-underline-offset:3px;overflow-wrap:anywhere}
 
 /* dark footer, folded in from the top-left: the voice + one yellow line */
 .help{--g:clamp(90px,10vw,160px);background:var(--night);color:var(--nbody);clip-path:polygon(var(--g) 0,100% 0,100% 100%,0 100%,0 var(--g));position:relative;padding:calc(var(--g) * .7) 0 40px}
@@ -149,6 +151,8 @@ a:hover{text-decoration-color:var(--gold)}
 .help .biz{margin:44px 0 0;padding-top:18px;border-top:1px solid var(--nrule);font-size:13px;color:var(--nsoft);display:grid;gap:4px}
 .help .biz p{margin:0}.help .biz a{color:var(--nbody)}
 .help :focus-visible{outline-color:var(--nink)}
+/* 2026-12-14: below ~1000px the heading starts inside the folded corner; start it under the fold instead. */
+@media (max-width:1000px){.help{padding-top:calc(var(--g) + 12px)}}
 
 @media (max-width:760px){
  .top nav{gap:18px;font-size:14px}.top nav .sec{display:none}
@@ -196,6 +200,13 @@ a:hover{text-decoration-color:var(--gold)}
   <li><a href="https://answerfinch.com/changelog/#v10-15"><span class="date"><time datetime="2026-12-07">7 Dec 2026</time></span><span class="p">Answerfinch</span><span class="t">A clearer first test and Free status</span></a></li>
   <li><a href="https://answerfinch.com/changelog/#v10-14"><span class="date"><time datetime="2026-12-07">7 Dec 2026</time></span><span class="p">Answerfinch</span><span class="t">Clearer sending limits and matching previews</span></a></li>
  </ol>
+</section>
+
+<section class="about" id="about" aria-labelledby="h-about">
+ <h2 id="h-about">About Lazy Labs</h2>
+ <p>Lazy Labs (레이지 랩스) is a sole proprietorship based in the Republic of Korea. It began operating on October 14, 2026. Its apps include Pollfold, a post-purchase survey app on the Shopify App Store, and Answerfinch, a Google Forms™ add-on on the Google Workspace Marketplace.</p>
+ <p>Pollfold: <a href="https://pollfold.com/">https://pollfold.com/</a> · Answerfinch: <a href="https://answerfinch.com/">https://answerfinch.com/</a></p>
+ <p>Contact: <a href="mailto:support@pollfold.com">support@pollfold.com</a> (Pollfold) · <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> (Answerfinch)</p>
 </section>
 </main>
 
