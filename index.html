@@ -194,6 +194,15 @@ a:hover{text-decoration-color:var(--gold)}
 .shot{margin:0;justify-self:end;width:min(100%,calc((100svh - 120px) * var(--ar,1.226)),var(--max,100%))}
 .shot img{display:block;width:100%;height:auto;border-radius:var(--r-card);border:1px solid var(--night-rule)}
 
+/* 2026-12-18 (#67, founder: words and card too far apart). The group sets the width: words 420 + 56 + card. The header uses the
+   same box, so logo = words on the left and menu = card on the right, and the distance stays the same at every window size. */
+@media (min-width:761px){
+ .night{--card:min(var(--max,560px),calc((100svh - 120px) * var(--ar,1)));--group:calc(420px + 56px + var(--card) + 80px)}
+ .night .top,.scene{max-width:var(--group);padding-left:40px;padding-right:40px}
+ .scene{grid-template-columns:minmax(0,420px) minmax(0,var(--card));gap:56px}
+ .shot{width:100%;max-width:none}
+}
+
 /* motion: the scene's corner folds over once, shortly after load */
 .fold-js .night:not(.play){--f:0px}
 .night.play{transition:--f .9s cubic-bezier(.3,.7,.15,1)}
@@ -247,7 +256,7 @@ a:hover{text-decoration-color:var(--gold)}
 </style>
 </head>
 <body>
-<section class="night" id="scene" aria-labelledby="h1">
+<section class="night" id="scene" style="--ar:0.977;--max:560px" aria-labelledby="h1">
  <header class="top">
   <a class="wm" href="./" aria-label="Lazy Labs home">lazy labs<i></i></a>
   <nav aria-label="Products and sections"><a href="https://pollfold.com/">Pollfold</a><a href="https://answerfinch.com/">Answerfinch</a><a class="sec" href="#lately">Lately</a><a class="sec" href="#help">Help</a></nav>
@@ -261,7 +270,7 @@ a:hover{text-decoration-color:var(--gold)}
    <p class="lock"><a href="https://answerfinch.com/"><img src="assets/af-mark.svg" width="40" height="40" alt=""><span><b>Answerfinch</b><small>for Google Forms™</small></span></a></p>
    <a class="go" href="https://answerfinch.com/changelog/#v10-18">What changed</a>
   </div>
-  <figure class="shot" style="--ar:1.206;--max:100%"><picture><source media="(max-width: 760px)" srcset="assets/af-editor-v1018-m.jpg" width="1380" height="948"><img src="assets/af-editor-v1018-3x.jpg" srcset="assets/af-editor-v1018-1140.jpg 1140w, assets/af-editor-v1018-3x.jpg 2280w" sizes="(max-width: 760px) calc(100vw - 40px), 58vw" width="2280" height="1890" alt="Answerfinch rule editor with Every response chosen, set up to email new form submissions to team@example.test (sample data)."></picture></figure>
+  <figure class="shot"><img src="assets/af-sidebar-v1018-4x.jpg" srcset="assets/af-sidebar-v1018-600.jpg 600w, assets/af-sidebar-v1018-4x.jpg 1200w" sizes="(max-width: 760px) calc(100vw - 40px), 58vw" width="1200" height="1228" alt="Answerfinch sidebar with one running rule, Notify me about a response: every response, emailed to team@example.test (sample data)."></figure>
  </div>
  <span class="flap" aria-hidden="true"></span>
 </section>
@@ -287,8 +296,6 @@ a:hover{text-decoration-color:var(--gold)}
 <section class="about" id="about" aria-labelledby="h-about">
  <h2 id="h-about">About Lazy Labs</h2>
  <p>Lazy Labs (레이지 랩스) is a sole proprietorship based in the Republic of Korea. It began operating on October 14, 2026. Its apps include Pollfold, a post-purchase survey app on the Shopify App Store, and Answerfinch, a Google Forms™ add-on on the Google Workspace Marketplace.</p>
- <p>Pollfold: <a href="https://pollfold.com/">https://pollfold.com/</a> · Answerfinch: <a href="https://answerfinch.com/">https://answerfinch.com/</a></p>
- <p>Contact: <a href="mailto:support@pollfold.com">support@pollfold.com</a> (Pollfold) · <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> (Answerfinch)</p>
 </section>
 </main>
 
