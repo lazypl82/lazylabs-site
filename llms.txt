@@ -1,6 +1,6 @@
 # Lazy Labs
 
-> Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms.
+> Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms™.
 
 ## Studio
 
@@ -12,7 +12,7 @@
 - [Pollfold App Store listing](https://apps.shopify.com/pollfold-multi-store-survey)
 - [Pollfold changelog](https://pollfold.com/changelog/)
 - [Pollfold data and permissions](https://pollfold.com/data/)
-- [Answerfinch](https://answerfinch.com/): a Google Forms add-on that sends an email when a response matches your rule. Free runs one rule at a time; Pro is USD 4 a month or USD 29 a year and adds up to 10 recipients in total across To, CC and BCC, To addresses by answer and a custom sender name. Answerfinch processes form responses in Google Apps Script, not on Lazy Labs servers.
+- [Answerfinch](https://answerfinch.com/): a Google Forms™ add-on that sends an email when a response matches your rule. Free runs one rule at a time; Pro is USD 4 a month or USD 29 a year and adds up to 10 recipients in total across To, CC and BCC, To addresses by answer and a custom sender name. Answerfinch processes form responses in Google Apps Script, not on Lazy Labs servers.
 - [Answerfinch Marketplace listing](https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339)
 - [Answerfinch changelog](https://answerfinch.com/changelog/)
 - [Answerfinch privacy policy](https://answerfinch.com/privacy.html)

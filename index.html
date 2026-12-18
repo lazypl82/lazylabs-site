@@ -2,7 +2,7 @@
 <html lang="en" data-lz-scheme="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lazy Labs: the studio behind Pollfold and Answerfinch</title>
-<meta name="description" content="Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms.">
+<meta name="description" content="Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms™.">
 <meta name="robots" content="index,follow">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#fbfaf8">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lazy Labs">
 <meta property="og:title" content="Lazy Labs: the studio behind Pollfold and Answerfinch">
-<meta property="og:description" content="Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms.">
+<meta property="og:description" content="Lazy Labs is a software studio in Bucheon, South Korea. It makes Pollfold for Shopify and Answerfinch for Google Forms™.">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://lazylabshq.com/assets/og-light-1200x630.png">
 <meta property="og:image:type" content="image/png">
@@ -122,6 +122,10 @@
 @font-face{font-family:"Figtree";font-weight:700;font-display:swap;src:url("assets/fonts/Figtree-Bold.woff2") format("woff2")}
 
 
+/* Until Figtree arrives: Arial at Figtree's width and height, so the first visit shows no jump (measured 2026-12-18). */
+@font-face{font-family:"Figtree fallback";font-weight:400 500;src:local("Arial");size-adjust:100.59%;ascent-override:94.44%;descent-override:24.85%;line-gap-override:0%}
+@font-face{font-family:"Figtree fallback";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT");size-adjust:94.78%;ascent-override:100.23%;descent-override:26.38%;line-gap-override:0%}
+:root{--font:"Figtree","Figtree fallback",system-ui,-apple-system,"Segoe UI",sans-serif}
 /* Prices in the two app rows are typed here: change them together with the product sites (lazylabs-ops#68). */
 /* Hub home · light, company first. One sentence at full width, then rows on the same left edge. No dark scene, no boxes.
    The gold dot of the wordmark is also the full stop of the sentence; gold is used nowhere else. */
