@@ -134,8 +134,8 @@ a{color:inherit;text-decoration-color:var(--link-color);text-decoration-thicknes
 h1{margin:clamp(24px,5.4vh,60px) 0 0;color:var(--ink);font-weight:600;font-size:clamp(39px,min(8vw,13.2vh),122px);line-height:.98;letter-spacing:-.045em}h1>span{display:block;white-space:nowrap}h1 .w,h1 .l{display:inline-block}
 h1 i{display:inline-block;width:.17em;height:.17em;margin-left:.05em;border-radius:50%;background:var(--gold)}
 .lead{margin:clamp(22px,4vh,40px) 0 0;max-width:46em;font-size:clamp(18px,1.6vw,23px);line-height:1.5;text-wrap:pretty}
-/* Motion, one idea: one thing, done. The sentence rises line by line and the gold full stop lands. Further down a line is drawn,
-   its rows come up, and every promise gets its full stop stamped. The script only plays; nothing waits hidden, so the page is complete without it. */
+/* Motion: the full stop settles once, and an app row answers the pointer. Nothing else moves. */
+@media (prefers-reduced-motion:no-preference){h1 i{animation:stop .5s cubic-bezier(.3,1.5,.5,1) .25s backwards}@keyframes stop{from{transform:scale(0)}}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .vow b .dot{display:inline-block;width:.27em;height:.27em;margin-left:.1em;border-radius:50%;background:var(--gold)}
 .apps{list-style:none;margin:clamp(36px,7vh,76px) 0 0;padding:2px 0 0}
@@ -167,20 +167,7 @@ footer{margin-top:clamp(80px,9vw,136px);padding:26px 0 48px;border-top:2px solid
 <h1 data-lz-exempt aria-label="You shouldn’t need expensive software to get one thing done."><span><span class="w"><span class="l">You shouldn’t need</span></span></span> <span><span class="w"><span class="l">expensive software</span></span></span> <span><span class="w"><span class="l">to get one thing done</span></span><i></i></span></h1>
 <p class="lead">Lazy Labs makes Pollfold for Shopify and Answerfinch for <span class="nw">Google Forms™.</span></p>
 <ul class="apps" id="apps"><li class="pollfold"><img src="assets/pf-mark.svg" width="56" height="56" alt=""><div><b><a href="https://pollfold.com/">Pollfold</a></b><small>for Shopify</small></div><p>Shows the order value behind each answer to “How did you hear about us?”<small class="price">Free, or $12 every 30 days for one store</small></p><a class="s" href="https://apps.shopify.com/pollfold-multi-store-survey">Shopify App Store</a></li><li class="answerfinch"><img src="assets/af-mark.svg" width="56" height="56" alt=""><div><b><a href="https://answerfinch.com/">Answerfinch</a></b><small>for Google Forms™</small></div><p>Emails the answers when a response matches your rule.<small class="price">Free, or $4 a month for Pro</small></p><a class="s" href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339">Google Workspace Marketplace</a></li></ul>
-<script>/* Plays only in a tab that is being looked at, and never with reduced motion. Every animation is also cleared by a timer, so a frozen frame clock cannot leave words hidden. */
-(()=>{const d=document;if(d.hidden||!d.body.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-const out='cubic-bezier(.16,1,.3,1)',go=(e,k,ms,at=0,ease=out,pseudo)=>{if(!e)return;try{const a=e.animate(k,{duration:ms,delay:at,easing:ease,fill:'backwards',pseudoElement:pseudo});setTimeout(()=>a.cancel(),ms+at+250)}catch(x){}};
-const line=(e,at)=>go(e,[{transform:'scaleX(0)'},{transform:'none'}],900,at,'cubic-bezier(.65,0,.15,1)','::before');
-const rise=(e,at)=>go(e,[{transform:'translateY(38px)',clipPath:'inset(0 -40px 100% -40px)'},{transform:'none',clipPath:'inset(0 -40px 0 -40px)'}],850,at);
-const q=(s,r=d)=>[...r.querySelectorAll(s)];
-q('h1 .w').forEach((w,i)=>{go(w,[{clipPath:'inset(-.06em -.3em -.2em -.1em)'},{clipPath:'inset(-.06em -.3em -.2em -.1em)'}],760,i*85,'linear');go(w.firstChild,[{transform:'translateY(122%)'},{transform:'none'}],760,i*85)});
-go(d.querySelector('h1 i'),[{transform:'translateY(-2.1em) scale(.8,1.25)',opacity:0,easing:'cubic-bezier(.5,0,.9,.6)'},{opacity:1,offset:.12},{transform:'translateY(0) scale(1,1)',offset:.5},{transform:'translateY(.03em) scale(1.35,.66)',offset:.58,easing:'cubic-bezier(.2,.7,.4,1)'},{transform:'translateY(-.24em) scale(.94,1.06)',offset:.76,easing:'cubic-bezier(.6,0,.8,.5)'},{transform:'translateY(0) scale(1.12,.88)',offset:.92},{transform:'none'}],640,540,'linear');
-const apps=d.getElementById('apps');line(apps,420);q('li',apps).forEach((e,i)=>rise(e,560+i*110));
-addEventListener('DOMContentLoaded',()=>{if(!('IntersectionObserver'in window))return;
-const stamp=e=>go(e,[{transform:'none'},{transform:'scale(2.5)',offset:.3,easing:'cubic-bezier(.5,0,.8,.4)'},{transform:'scale(.62)',offset:.58},{transform:'scale(1.22)',offset:.78},{transform:'none'}],560,0,'ease-out');
-const seen=(f,o)=>{const io=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){io.unobserve(x.target);if(!d.hidden)f(x.target)}}),o);return io};
-const enter=seen(e=>e.matches('.rows')?line(e,0):rise(e,0)),late=seen(e=>stamp(e),{rootMargin:'0px 0px -22% 0px'});
-q('.sec h2,.rows,.rows li,.about,.mail').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight)enter.observe(e)});q('.vow .dot').forEach(e=>late.observe(e))})})()</script>
+
 <section class="sec" id="promises"><h2>Our promises</h2><ul class="rows vow">
 <li><b>We reply by email within 1 business day<i class="dot" aria-hidden="true"></i><span class="vh">.</span></b><span><a href="#contact">Contact</a></span></li>
 <li><b>Every change, dated<i class="dot" aria-hidden="true"></i><span class="vh">.</span></b><span><a href="https://pollfold.com/changelog/">Pollfold changelog</a><a href="https://answerfinch.com/changelog/">Answerfinch changelog</a></span></li>
