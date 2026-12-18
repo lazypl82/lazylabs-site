@@ -143,6 +143,8 @@ a{color:inherit;text-decoration-color:var(--link-color);text-decoration-thicknes
 .how{margin:clamp(12px,2.2vh,22px) 0 0;font-size:20px;line-height:1.5;color:var(--night-body)}
 /* The product's own mark at text height, one link with its name. */
 .prod{white-space:nowrap;text-decoration:none;font-weight:500;color:var(--night-ink)}.prod img{width:28px;height:28px;margin:-4px 9px -4px 0;border-radius:7px;vertical-align:-3px}.prod span{text-decoration:underline;text-decoration-color:var(--link-color);text-decoration-thickness:var(--link-thickness);text-underline-offset:var(--link-offset)}.prod:hover span{text-decoration-color:currentColor}
+/* The store, where the interest starts: after the sentence on wide screens, under the answer on phones. Quiet, so the answer keeps the weight. */
+.line{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:22px}.get{font-size:var(--t-ui);color:var(--night-soft);white-space:nowrap}.get:hover{color:var(--night-ink)}
 .answer{margin:2px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:16px}
 .answer b{font-weight:600;font-size:min(3.4vw,6.4vh,48px);line-height:1.2;letter-spacing:-.022em;color:var(--gold)}.answer small{font-size:var(--t-small);color:var(--night-soft)}
 /* Motion: the question is there first; its answer arrives once. Nothing else moves. */
@@ -159,7 +161,7 @@ ol a:hover .t{text-decoration:underline;text-decoration-thickness:1.5px;text-und
 .biz{margin-top:72px;padding-top:24px;border-top:1px solid var(--night-rule);font-size:var(--t-small);line-height:var(--lh-small);color:var(--night-soft);display:grid;grid-template-columns:1fr 1fr;column-gap:28px;row-gap:8px}.biz p{margin:0}.biz p:nth-child(n+2){grid-column:2}
 @media (max-width:760px){
  :root{--big:clamp(31px,9.2vw,40px)}.top nav{gap:18px;font-size:var(--t-small)}.top nav .far{display:none}
- .story{padding-block:12px 32px}.who{font-size:var(--t-body)}.say{text-wrap:balance}.how{font-size:var(--t-body);margin-top:12px;text-wrap:balance}.prod img{width:24px;height:24px;margin-right:8px;border-radius:6px;vertical-align:-2px}.answer{column-gap:10px}.answer b{font-size:clamp(23px,6.7vw,30px)}
+ .story{padding-block:12px 32px}.who{font-size:var(--t-body)}.say{text-wrap:balance}.how{font-size:var(--t-body);margin-top:12px;text-wrap:balance}.prod img{width:24px;height:24px;margin-right:8px;border-radius:6px;vertical-align:-2px}.answer{column-gap:10px}.scene{display:flex;flex-direction:column}.line{display:contents}.get{order:1;align-self:flex-start;margin-top:8px}.answer b{font-size:clamp(23px,6.7vw,30px)}
  .sec{grid-template-columns:minmax(0,1fr);row-gap:24px;padding-block:72px}.h{font-size:32px}.biz{grid-template-columns:1fr;margin-top:48px}.biz p:nth-child(n+2){grid-column:1}
 }
 </style></head>
@@ -170,10 +172,12 @@ ol a:hover .t{text-decoration:underline;text-decoration-thickness:1.5px;text-und
  <div class="in story" id="products">
   <h1 class="who" id="h1" data-lz-exempt>Lazy Labs makes a survey app for Shopify and an email add-on for Google Forms™.</h1>
   <article class="scene"><h2 class="say" data-lz-exempt><span>Buyers say a friend sent them.</span> What are those orders worth?</h2>
-   <p class="how"><a class="prod" href="https://pollfold.com/"><img src="assets/pf-mark.svg" width="28" height="28" alt=""><span>Pollfold</span></a> adds up the orders behind that answer.</p>
+   <div class="line"><p class="how"><a class="prod" href="https://pollfold.com/"><img src="assets/pf-mark.svg" width="28" height="28" alt=""><span>Pollfold</span></a> adds up the orders behind that answer.</p>
+    <a class="get" href="https://apps.shopify.com/pollfold-multi-store-survey">Shopify App Store</a></div>
    <p class="answer"><b>12 orders worth $840</b> <small>Sample data</small></p></article>
   <article class="scene"><h2 class="say" data-lz-exempt><span>Someone asks for a refund in your form.</span> Who gets the email?</h2>
-   <p class="how"><a class="prod" href="https://answerfinch.com/"><img src="assets/af-mark.svg" width="28" height="28" alt=""><span>Answerfinch</span></a> emails the person you picked for refunds.</p>
+   <div class="line"><p class="how"><a class="prod" href="https://answerfinch.com/"><img src="assets/af-mark.svg" width="28" height="28" alt=""><span>Answerfinch</span></a> emails the person you picked for refunds.</p>
+    <a class="get" href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339">Google Workspace Marketplace</a></div>
    <p class="answer"><b>billing@example.com</b> <small>Sample data</small></p></article>
  </div>
 </section>
@@ -188,8 +192,6 @@ ol a:hover .t{text-decoration:underline;text-decoration-thickness:1.5px;text-und
 <footer class="help" id="help"><div class="in"><div class="sec"><h2 class="h"><span>Need a hand?</span> We reply by email within 1 business day.</h2><ul>
    <li>Pollfold: <a href="mailto:support@pollfold.com">support@pollfold.com</a></li>
    <li>Answerfinch: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a></li>
-   <li>Pollfold on the <a href="https://apps.shopify.com/pollfold-multi-store-survey">Shopify App Store</a></li>
-   <li>Answerfinch on the <a href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339">Google Workspace Marketplace</a></li>
    <li>Every change, dated: <a href="https://pollfold.com/changelog/">Pollfold changelog</a> · <a href="https://answerfinch.com/changelog/">Answerfinch changelog</a></li>
    <li>Before a product ends, at least 90 days’ notice: <a href="https://app.pollfold.com/terms">Pollfold terms</a> · <a href="https://answerfinch.com/terms.html">Answerfinch terms</a></li>
   </ul></div><div class="biz">
