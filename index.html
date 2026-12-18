@@ -122,6 +122,10 @@
 @font-face{font-family:"Figtree";font-weight:700;font-display:swap;src:url("assets/fonts/Figtree-Bold.woff2") format("woff2")}
 
 
+/* Until Figtree arrives: Arial at Figtree's width and height, so the first visit shows no jump (measured 2026-12-18). */
+@font-face{font-family:"Figtree fallback";font-weight:400 500;src:local("Arial");size-adjust:100.59%;ascent-override:94.44%;descent-override:24.85%;line-gap-override:0%}
+@font-face{font-family:"Figtree fallback";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT");size-adjust:94.78%;ascent-override:100.23%;descent-override:26.38%;line-gap-override:0%}
+:root{--font:"Figtree","Figtree fallback",system-ui,-apple-system,"Segoe UI",sans-serif}
 /* Prices in the two app rows are typed here: change them together with the product sites (lazylabs-ops#68). */
 /* Hub home · light, company first. One sentence at full width, then rows on the same left edge. No dark scene, no boxes.
    The gold dot of the wordmark is also the full stop of the sentence; gold is used nowhere else. */
